@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="Arash Izadi">
+<style><![CDATA[
+@property --fan { syntax: "<angle>"; inherits: true; initial-value: 15deg; }
+.fan rect { fill: var(--paper, #fff); stroke: var(--pen, #17222b); stroke-width: 3.5; transform-origin: 500px 500px; transform: rotate(calc(var(--i) * var(--fan))); }
+.shards { opacity: 0.86; }
+.shards path { stroke-width: 1; }
+.pen { fill: none; stroke: var(--pen, #17222b); stroke-width: 23; stroke-linecap: round; stroke-linejoin: round; }
+.pen .core { stroke: #f4c64f; stroke-width: 11; }
+@media (prefers-reduced-motion: no-preference) {
+  svg { animation: fan 1.7s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .fan rect { stroke-dasharray: 1; animation: draw 1.4s ease-in-out both, paper 0.5s 0.9s both, turn 36s 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+  .shards path { animation: shard 0.8s calc(0.9s + var(--k) * 40ms) cubic-bezier(0.2, 0.9, 0.3, 1.15) both, facet 6s calc(3.4s + var(--k) * 90ms) ease-in-out infinite; }
+  .pen path { stroke-dasharray: 1 2; animation: pen 0.55s calc(1.3s + var(--n) * 90ms) ease-out both; }
+}
+@keyframes fan { from { --fan: 0deg; } }
+@keyframes turn { to { rotate: calc((var(--i) + 1) * 90deg); } }
+@keyframes facet { 0%, 26%, 100% { transform: none; opacity: 1; } 9% { transform: scale(0.7) rotate(16deg); opacity: 0.6; } 18% { transform: scale(1.07) rotate(-4deg); opacity: 1; } }
+@keyframes draw { from { stroke-dashoffset: 1; } }
+@keyframes paper { from { fill-opacity: 0; } }
+@keyframes shard { from { opacity: 0; transform: scale(0) rotate(-70deg); } }
+@keyframes pen { from { stroke-dashoffset: 1.02; opacity: 0; } 3% { opacity: 1; } }
+]]></style>
+  <g class="fan">
+    <rect style="--i:5" x="162" y="162" width="676" height="676" pathLength="1" />
+    <rect style="--i:4" x="162" y="162" width="676" height="676" pathLength="1" />
+    <rect style="--i:3" x="162" y="162" width="676" height="676" pathLength="1" />
+    <rect style="--i:2" x="162" y="162" width="676" height="676" pathLength="1" />
+    <rect style="--i:1" x="162" y="162" width="676" height="676" pathLength="1" />
+    <rect style="--i:0" x="162" y="162" width="676" height="676" pathLength="1" />
+  </g>
+  <g class="shards">
+    <path style="--k:0;--x:-168px;--y:292px;fill:#f25bd2;stroke:#f25bd2;transform-origin:304px 842px" d="M264 980L383.3 865.5L343.8 704.8L224.5 819.3Z" />
+    <path style="--k:1;--x:-83px;--y:247px;fill:#b39cf5;stroke:#b39cf5;transform-origin:423px 728px" d="M383.3 865.5L502.7 751L463.2 590.3L343.8 704.8Z" />
+    <path style="--k:2;--x:71px;--y:187px;fill:#dcc8fb;stroke:#dcc8fb;transform-origin:543px 613px" d="M502.7 751L622 636.5L582.5 475.8L463.2 590.3Z" />
+    <path style="--k:3;--x:221px;--y:-1px;fill:#ffb3bf;stroke:#ffb3bf;transform-origin:662px 499px" d="M622 636.5L741.3 522L701.8 361.3L582.5 475.8Z" />
+    <path style="--k:4;--x:270px;--y:-111px;fill:#5fe89a;stroke:#5fe89a;transform-origin:781px 384px" d="M741.3 522L860.7 407.5L821.2 246.8L701.8 361.3Z" />
+    <path style="--k:5;--x:320px;--y:-152px;fill:#58d8ff;stroke:#58d8ff;transform-origin:887px 316px" d="M860.7 407.5L980 293L821.2 246.8Z" />
+    <path style="--k:6;--x:-229px;--y:176px;fill:#b39cf5;stroke:#b39cf5;transform-origin:264px 682px" d="M224.5 819.3L343.8 704.8L304.3 544.2L185 658.7Z" />
+    <path style="--k:7;--x:-179px;--y:104px;fill:#b9e2fb;stroke:#b9e2fb;transform-origin:384px 567px" d="M343.8 704.8L463.2 590.3L423.7 429.7L304.3 544.2Z" />
+    <path style="--k:8;--x:10px;--y:-163px;fill:#dcc8fb;stroke:#dcc8fb;transform-origin:503px 453px" d="M463.2 590.3L582.5 475.8L543 315.2L423.7 429.7Z" />
+    <path style="--k:9;--x:145px;--y:-193px;fill:#f7a8dd;stroke:#f7a8dd;transform-origin:622px 338px" d="M582.5 475.8L701.8 361.3L662.3 200.7L543 315.2Z" />
+    <path style="--k:10;--x:213px;--y:-214px;fill:#5fe89a;stroke:#5fe89a;transform-origin:728px 270px" d="M701.8 361.3L821.2 246.8L662.3 200.7Z" />
+    <path style="--k:11;--x:-277px;--y:21px;fill:#b9e2fb;stroke:#b9e2fb;transform-origin:225px 521px" d="M185 658.7L304.3 544.2L264.8 383.5L145.5 498Z" />
+    <path style="--k:12;--x:-198px;--y:-118px;fill:#dcc8fb;stroke:#dcc8fb;transform-origin:344px 407px" d="M304.3 544.2L423.7 429.7L384.2 269L264.8 383.5Z" />
+    <path style="--k:13;--x:-42px;--y:-242px;fill:#f7a8dd;stroke:#f7a8dd;transform-origin:464px 292px" d="M423.7 429.7L543 315.2L503.5 154.5L384.2 269Z" />
+    <path style="--k:14;--x:69px;--y:-274px;fill:#ffb3bf;stroke:#ffb3bf;transform-origin:570px 223px" d="M543 315.2L662.3 200.7L503.5 154.5Z" />
+    <path style="--k:15;--x:-285px;--y:-127px;fill:#dcc8fb;stroke:#dcc8fb;transform-origin:185px 360px" d="M145.5 498L264.8 383.5L225.3 222.8L106 337.3Z" />
+    <path style="--k:16;--x:-183px;--y:-238px;fill:#b9e2fb;stroke:#b9e2fb;transform-origin:305px 246px" d="M264.8 383.5L384.2 269L344.7 108.3L225.3 222.8Z" />
+    <path style="--k:17;--x:-82px;--y:-296px;fill:#ffd3b8;stroke:#ffd3b8;transform-origin:411px 177px" d="M384.2 269L503.5 154.5L344.7 108.3Z" />
+    <path style="--k:18;--x:-284px;--y:-241px;fill:#f4606c;stroke:#f4606c;transform-origin:146px 200px" d="M106 337.3L225.3 222.8L185.8 62.2L66.5 176.7Z" />
+    <path style="--k:19;--x:-202px;--y:-301px;fill:#ffb3bf;stroke:#ffb3bf;transform-origin:252px 131px" d="M225.3 222.8L344.7 108.3L185.8 62.2Z" />
+    <path style="--k:20;--x:-302px;--y:-307px;fill:#5fe89a;stroke:#5fe89a;transform-origin:93px 85px" d="M66.5 176.7L185.8 62.2L98.5 36.8L44.8 88.3Z" />
+    <path style="--k:21;--x:-323px;--y:-312px;fill:#58d8ff;stroke:#58d8ff;transform-origin:55px 70px" d="M44.8 88.3L98.5 36.8L27 16Z" />
+  </g>
+  <g class="pen">
+    <g transform="translate(200.5 351.2) scale(1.24)"><path style="--n:0" pathLength="1" d="M0 100L38 0L76 100" /><path style="--n:1" pathLength="1" d="M15 66H61" /></g>
+    <g transform="translate(341.9 351.2) scale(1.24)"><path style="--n:2" pathLength="1" d="M0 100V0H33A29 29 0 0 1 33 58H0" /><path style="--n:3" pathLength="1" d="M34 58L64 100" /></g>
+    <g transform="translate(460.9 351.2) scale(1.24)"><path style="--n:4" pathLength="1" d="M0 100L38 0L76 100" /><path style="--n:5" pathLength="1" d="M15 66H61" /></g>
+    <g transform="translate(594.9 351.2) scale(1.24)"><path style="--n:6" pathLength="1" d="M57 19C52 6 42 -1 30 -1C13 -1 3 10 3 25C3 57 59 41 59 74C59 91 47 101 30 101C15 101 4 93 0 79" /></g>
+    <g transform="translate(720.1 351.2) scale(1.24)"><path style="--n:7" pathLength="1" d="M0 0V100" /><path style="--n:8" pathLength="1" d="M64 0V100" /><path style="--n:9" pathLength="1" d="M0 50H64" /></g>
+    <g transform="translate(279.9 524.8) scale(1.24)"><path style="--n:10" pathLength="1" d="M0 0V100" /></g>
+    <g transform="translate(327.0 524.8) scale(1.24)"><path style="--n:11" pathLength="1" d="M1 0H60L0 100H62" /></g>
+    <g transform="translate(443.6 524.8) scale(1.24)"><path style="--n:12" pathLength="1" d="M0 100L38 0L76 100" /><path style="--n:13" pathLength="1" d="M15 66H61" /></g>
+    <g transform="translate(584.9 524.8) scale(1.24)"><path style="--n:14" pathLength="1" d="M0 0V100H26C54 100 68 79 68 50C68 21 54 0 26 0Z" /></g>
+    <g transform="translate(720.1 524.8) scale(1.24)"><path style="--n:15" pathLength="1" d="M0 0V100" /></g>
+    <path class="core" style="--n:16" pathLength="1" transform="translate(720.1 524.8) scale(1.24)" d="M0 1V100" />
+  </g>
+</svg>

@@ -4,23 +4,49 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Arash Izadi | Senior Software Engineer | Platform, Infrastructure, Reliability</title>
+  <title>Arash Izadi | Senior Software Engineer, Platform &amp; Infrastructure</title>
   <meta name="description"
     content="Arash Izadi is a Senior Software Engineer who builds and runs AWS/Kubernetes platforms, release pipelines, access control, and observability for HIPAA- and SOC 2-regulated healthcare products." />
-  <meta name="keywords"
-    content="Arash Izadi, Senior Software Engineer, Platform Engineer, SRE, Infrastructure, Reliability Engineering, Developer Productivity, System Design, Application Modernization, AWS, EKS, Kubernetes, Terraform, Helm, ArgoCD, GitHub Actions, Go, Scala, Ruby on Rails, Observability, CI/CD, HIPAA, SOC 2" />
   <meta name="author" content="Arash Izadi" />
   <link rel="canonical" href="https://arashizadi.com/" />
+
   <meta property="og:title" content="Arash Izadi | Senior Software Engineer" />
   <meta property="og:description"
     content="Platform and infrastructure engineering: AWS/Kubernetes, release pipelines, access control, and observability for regulated healthcare products." />
   <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://arashizadi.com/" />
+  <meta property="og:image" content="https://arashizadi.com/assets/share.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The Arash Izadi logo, a colorful triangle over a fan of squares, beside the words: I build and run the platform other engineers ship on." />
   <meta property="profile:first_name" content="Arash" />
   <meta property="profile:last_name" content="Izadi" />
+  <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#17212a" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+
+  <!-- Applied before first paint so a saved theme never flashes. -->
+  <script>
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved === "dark" || saved === "light") document.documentElement.dataset.theme = saved;
+    } catch { /* storage blocked: follow the system setting */ }
+  </script>
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="modulepreload" href="/assets/platform.js" />
+  <link rel="modulepreload" href="/assets/backend.js" />
+  <link rel="modulepreload" href="/assets/studio.js" />
+  <link rel="modulepreload" href="/assets/scroll.js" />
+  <link rel="modulepreload" href="/assets/shatter.js" />
+  <link rel="modulepreload" href="/assets/audio.js" />
+  <script type="module" src="/assets/site.js"></script>
+  <noscript><style>.bay, .lab, .zones button, .cases, .report { display: none; }</style></noscript>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -40,51 +66,19 @@
       "https://github.com/arashizadi",
       "https://linkedin.com/in/arashizadi"
     ],
-    "worksFor": {
-      "@type": "Organization",
-      "name": "RVO Health"
-    },
+    "worksFor": { "@type": "Organization", "name": "RVO Health" },
     "alumniOf": [
-      {
-        "@type": "CollegeOrUniversity",
-        "name": "CUNY New York City College of Technology"
-      },
-      {
-        "@type": "CollegeOrUniversity",
-        "name": "CUNY Queensborough Community College"
-      },
-      {
-        "@type": "CollegeOrUniversity",
-        "name": "University of Colorado Boulder"
-      }
+      { "@type": "CollegeOrUniversity", "name": "CUNY New York City College of Technology" },
+      { "@type": "CollegeOrUniversity", "name": "CUNY Queensborough Community College" },
+      { "@type": "CollegeOrUniversity", "name": "University of Colorado Boulder" }
     ],
     "award": "2nd place, US-China Young Maker Competition 2026",
     "knowsAbout": [
-      "Platform Engineering",
-      "Site Reliability Engineering",
-      "Infrastructure as Code",
-      "Application Modernization",
-      "Release Engineering",
-      "System Design",
-      "AWS",
-      "Amazon EKS",
-      "Kubernetes",
-      "Helm",
-      "ArgoCD",
-      "Terraform",
-      "GitHub Actions",
-      "CI/CD Automation",
-      "Observability",
-      "Incident Response",
-      "Cloud Security",
-      "HIPAA",
-      "SOC 2",
-      "Go",
-      "Scala",
-      "Ruby on Rails",
-      "Python",
-      "PostgreSQL",
-      "Developer Productivity",
+      "Platform Engineering", "Site Reliability Engineering", "Infrastructure as Code",
+      "Application Modernization", "Release Engineering", "System Design", "AWS", "Amazon EKS",
+      "Kubernetes", "Helm", "ArgoCD", "Terraform", "GitHub Actions", "CI/CD Automation",
+      "Observability", "Incident Response", "Cloud Security", "HIPAA", "SOC 2", "Go", "Scala",
+      "Ruby on Rails", "Python", "PostgreSQL", "Developer Productivity",
       "AI-assisted development workflows"
     ],
     "hasCredential": [
@@ -92,10 +86,7 @@
         "@type": "EducationalOccupationalCredential",
         "credentialCategory": "degree",
         "name": "B.Tech. in Emerging Media Technology",
-        "recognizedBy": {
-          "@type": "CollegeOrUniversity",
-          "name": "CUNY New York City College of Technology"
-        }
+        "recognizedBy": { "@type": "CollegeOrUniversity", "name": "CUNY New York City College of Technology" }
       },
       {
         "@type": "EducationalOccupationalCredential",
@@ -107,433 +98,695 @@
       "@type": "Event",
       "name": "Intuit Open Source Meetup | Platform Engineering & AI",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-      "location": {
-        "@type": "Place",
-        "name": "San Diego, California"
-      },
-      "performer": {
-        "@type": "Person",
-        "name": "Arash Izadi"
-      },
+      "location": { "@type": "Place", "name": "San Diego, California" },
+      "performer": { "@type": "Person", "name": "Arash Izadi" },
       "description": "Presented 'What is Devbox and why you need it?' on reproducible developer environments, onboarding speed, and CI consistency.",
       "url": "https://vimeo.com/1187943347?fl=pl&fe=sh#t=35m40s"
     }
   }
   </script>
-
-  <style>
-    body.dark-mode {
-      background-color: #121212;
-      color: #f1f1f1;
-    }
-
-    body.dark-mode .accordion-button {
-      background-color: #1e1e1e;
-      color: #f1f1f1;
-    }
-
-    body.dark-mode .accordion-body {
-      background-color: #1c1c1c;
-      color: #e0e0e0;
-    }
-
-    body.dark-mode a {
-      color: #9dc9ff;
-    }
-
-    body.dark-mode .text-muted {
-      color: #cfcfcf !important;
-    }
-
-    .header-icon-button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 2.5rem;
-      height: 2.5rem;
-      padding: 0;
-      border-radius: 0.375rem;
-      background-color: rgba(250, 250, 250, 0.85);
-      color: #000;
-      border: none;
-      box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
-      transition: background-color 0.3s ease, color 0.3s ease;
-    }
-
-    .header-icon-button i {
-      font-size: 1rem;
-    }
-
-    body.dark-mode .header-icon-button {
-      background-color: rgba(70, 70, 70, 0.9);
-      color: #fff;
-      box-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
-    }
-
-    body.dark-mode .accordion-button:not(.collapsed) {
-      background-color: #2a2a2a;
-      color: #ffffff;
-      box-shadow: none;
-    }
-
-    .header-actions {
-      display: flex;
-      gap: 0.5rem;
-      align-items: center;
-      justify-content: flex-start;
-      flex-wrap: wrap;
-    }
-
-    @media (min-width: 768px) {
-      .header-actions {
-        justify-content: flex-end;
-      }
-    }
-
-    body.dark-mode .accordion-item {
-      border: 1px solid #333;
-    }
-
-    body,
-    .accordion-button,
-    .accordion-body {
-      transition: background-color 0.3s ease, color 0.3s ease;
-    }
-
-    .intro {
-      max-width: 52rem;
-      font-size: 1.05rem;
-    }
-
-    .role-dates {
-      font-weight: 400;
-      opacity: 0.75;
-      white-space: nowrap;
-    }
-
-    /* Keyboard focus visibility */
-    .header-icon-button:focus-visible,
-    .accordion-button:focus-visible,
-    a:focus-visible {
-      outline: 3px solid currentColor;
-      outline-offset: 3px;
-    }
-
-    /* Respect reduced motion preferences */
-    @media (prefers-reduced-motion: reduce) {
-
-      body,
-      .accordion-button,
-      .accordion-body,
-      .header-icon-button {
-        transition: none !important;
-      }
-
-      * {
-        scroll-behavior: auto !important;
-      }
-    }
-  </style>
 </head>
 
 <body>
-  <!-- Personal Info Section -->
-  <div class="container my-5">
-    <div class="row align-items-center">
-      <div class="col-md-6">
-        <h1 class="mb-1">Arash Izadi</h1>
-        <p class="mb-0">Senior Software Engineer, Platform &amp; Infrastructure at RVO Health</p>
-        <p class="text-muted">
-          <i class="bi bi-geo-alt-fill me-2" aria-hidden="true"></i>
-          Greater San Diego Area &middot; Temecula, CA
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="trunk" id="trunk" aria-hidden="true"></svg>
+
+  <header class="bar quiet" id="bar">
+    <a class="wordmark" href="#top"><img src="/assets/favicon.svg" alt="" width="28" height="28" />Arash Izadi</a>
+    <nav aria-label="Sections">
+      <a href="#bold-commander" aria-label="Bold Commander (bc)"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#panes" /></svg><span class="wide-name">Commander</span><span class="short-name">bc</span></a>
+      <a href="#bay"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#cloud" /></svg>Platform</a>
+      <a href="#backend"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#server" /></svg>Backend</a>
+      <a href="#experience"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#career" /></svg>Career</a>
+      <a href="#talk"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#mic" /></svg>Talk</a>
+      <a href="#studio"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#music" /></svg>Audio</a>
+      <a href="#contact"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#mail" /></svg>Contact</a>
+    </nav>
+    <button type="button" class="tool" id="find" aria-label="Search this site" aria-keyshortcuts="/ Control+K" title="Search (press /)" hidden><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#search" /></svg></button>
+    <button type="button" class="tool theme" id="theme" aria-label="Dark theme" aria-pressed="false" title="Switch theme" hidden><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#theme" /></svg></button>
+  </header>
+
+  <main id="main">
+    <section class="zen" id="top" aria-labelledby="name">
+      <h1 id="name">Arash Izadi</h1>
+      <button type="button" class="emblem" id="emblem" aria-label="Replay the logo animation" disabled>
+        <svg viewBox="0 0 1000 1000" aria-hidden="true">
+          <g class="fan">
+            <rect style="--i:5" x="162" y="162" width="676" height="676" pathLength="1" />
+            <rect style="--i:4" x="162" y="162" width="676" height="676" pathLength="1" />
+            <rect style="--i:3" x="162" y="162" width="676" height="676" pathLength="1" />
+            <rect style="--i:2" x="162" y="162" width="676" height="676" pathLength="1" />
+            <rect style="--i:1" x="162" y="162" width="676" height="676" pathLength="1" />
+            <rect style="--i:0" x="162" y="162" width="676" height="676" pathLength="1" />
+          </g>
+          <g class="shards">
+            <path style="--k:0;fill:#f25bd2;stroke:#f25bd2;transform-origin:304px 842px" d="M264 980L383.3 865.5L343.8 704.8L224.5 819.3Z" />
+            <path style="--k:1;fill:#b39cf5;stroke:#b39cf5;transform-origin:423px 728px" d="M383.3 865.5L502.7 751L463.2 590.3L343.8 704.8Z" />
+            <path style="--k:2;fill:#dcc8fb;stroke:#dcc8fb;transform-origin:543px 613px" d="M502.7 751L622 636.5L582.5 475.8L463.2 590.3Z" />
+            <path style="--k:3;fill:#ffb3bf;stroke:#ffb3bf;transform-origin:662px 499px" d="M622 636.5L741.3 522L701.8 361.3L582.5 475.8Z" />
+            <path style="--k:4;fill:#5fe89a;stroke:#5fe89a;transform-origin:781px 384px" d="M741.3 522L860.7 407.5L821.2 246.8L701.8 361.3Z" />
+            <path style="--k:5;fill:#58d8ff;stroke:#58d8ff;transform-origin:887px 316px" d="M860.7 407.5L980 293L821.2 246.8Z" />
+            <path style="--k:6;fill:#b39cf5;stroke:#b39cf5;transform-origin:264px 682px" d="M224.5 819.3L343.8 704.8L304.3 544.2L185 658.7Z" />
+            <path style="--k:7;fill:#b9e2fb;stroke:#b9e2fb;transform-origin:384px 567px" d="M343.8 704.8L463.2 590.3L423.7 429.7L304.3 544.2Z" />
+            <path style="--k:8;fill:#dcc8fb;stroke:#dcc8fb;transform-origin:503px 453px" d="M463.2 590.3L582.5 475.8L543 315.2L423.7 429.7Z" />
+            <path style="--k:9;fill:#f7a8dd;stroke:#f7a8dd;transform-origin:622px 338px" d="M582.5 475.8L701.8 361.3L662.3 200.7L543 315.2Z" />
+            <path style="--k:10;fill:#5fe89a;stroke:#5fe89a;transform-origin:728px 270px" d="M701.8 361.3L821.2 246.8L662.3 200.7Z" />
+            <path style="--k:11;fill:#b9e2fb;stroke:#b9e2fb;transform-origin:225px 521px" d="M185 658.7L304.3 544.2L264.8 383.5L145.5 498Z" />
+            <path style="--k:12;fill:#dcc8fb;stroke:#dcc8fb;transform-origin:344px 407px" d="M304.3 544.2L423.7 429.7L384.2 269L264.8 383.5Z" />
+            <path style="--k:13;fill:#f7a8dd;stroke:#f7a8dd;transform-origin:464px 292px" d="M423.7 429.7L543 315.2L503.5 154.5L384.2 269Z" />
+            <path style="--k:14;fill:#ffb3bf;stroke:#ffb3bf;transform-origin:570px 223px" d="M543 315.2L662.3 200.7L503.5 154.5Z" />
+            <path style="--k:15;fill:#dcc8fb;stroke:#dcc8fb;transform-origin:185px 360px" d="M145.5 498L264.8 383.5L225.3 222.8L106 337.3Z" />
+            <path style="--k:16;fill:#b9e2fb;stroke:#b9e2fb;transform-origin:305px 246px" d="M264.8 383.5L384.2 269L344.7 108.3L225.3 222.8Z" />
+            <path style="--k:17;fill:#ffd3b8;stroke:#ffd3b8;transform-origin:411px 177px" d="M384.2 269L503.5 154.5L344.7 108.3Z" />
+            <path style="--k:18;fill:#f4606c;stroke:#f4606c;transform-origin:146px 200px" d="M106 337.3L225.3 222.8L185.8 62.2L66.5 176.7Z" />
+            <path style="--k:19;fill:#ffb3bf;stroke:#ffb3bf;transform-origin:252px 131px" d="M225.3 222.8L344.7 108.3L185.8 62.2Z" />
+            <path style="--k:20;fill:#5fe89a;stroke:#5fe89a;transform-origin:93px 85px" d="M66.5 176.7L185.8 62.2L98.5 36.8L44.8 88.3Z" />
+            <path style="--k:21;fill:#58d8ff;stroke:#58d8ff;transform-origin:55px 70px" d="M44.8 88.3L98.5 36.8L27 16Z" />
+          </g>
+        </svg>
+        <svg class="letters" viewBox="0 0 1000 1000" aria-hidden="true">
+          <g class="pen">
+            <g transform="translate(200.5 351.2) scale(1.24)"><path style="--n:0" pathLength="1" d="M0 100L38 0L76 100" /><path style="--n:1" pathLength="1" d="M15 66H61" /></g>
+            <g transform="translate(341.9 351.2) scale(1.24)"><path style="--n:2" pathLength="1" d="M0 100V0H33A29 29 0 0 1 33 58H0" /><path style="--n:3" pathLength="1" d="M34 58L64 100" /></g>
+            <g transform="translate(460.9 351.2) scale(1.24)"><path style="--n:4" pathLength="1" d="M0 100L38 0L76 100" /><path style="--n:5" pathLength="1" d="M15 66H61" /></g>
+            <g transform="translate(594.9 351.2) scale(1.24)"><path style="--n:6" pathLength="1" d="M57 19C52 6 42 -1 30 -1C13 -1 3 10 3 25C3 57 59 41 59 74C59 91 47 101 30 101C15 101 4 93 0 79" /></g>
+            <g transform="translate(720.1 351.2) scale(1.24)"><path style="--n:7" pathLength="1" d="M0 0V100" /><path style="--n:8" pathLength="1" d="M64 0V100" /><path style="--n:9" pathLength="1" d="M0 50H64" /></g>
+            <g transform="translate(279.9 524.8) scale(1.24)"><path style="--n:10" pathLength="1" d="M0 0V100" /></g>
+            <g transform="translate(327.0 524.8) scale(1.24)"><path style="--n:11" pathLength="1" d="M1 0H60L0 100H62" /></g>
+            <g transform="translate(443.6 524.8) scale(1.24)"><path style="--n:12" pathLength="1" d="M0 100L38 0L76 100" /><path style="--n:13" pathLength="1" d="M15 66H61" /></g>
+            <g transform="translate(584.9 524.8) scale(1.24)"><path style="--n:14" pathLength="1" d="M0 0V100H26C54 100 68 79 68 50C68 21 54 0 26 0Z" /></g>
+            <g transform="translate(720.1 524.8) scale(1.24)"><path style="--n:15" pathLength="1" d="M0 0V100" /></g>
+            <path class="core" style="--n:16" pathLength="1" transform="translate(720.1 524.8) scale(1.24)" d="M0 1V100" />
+          </g>
+        </svg>
+      </button>
+      <div class="about">
+        <p class="lead">I build and run the platform other engineers ship on.</p>
+        <p class="pitch">AWS and Kubernetes infrastructure, release pipelines, access control, and observability for
+          HIPAA- and SOC 2-regulated healthcare products.</p>
+        <p class="role"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#briefcase" /></svg>Senior Software Engineer, Platform &amp; Infrastructure at RVO Health</p>
+        <p class="place"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#pin" /></svg>Greater San Diego Area &middot; Temecula, CA</p>
+        <p class="social">
+          <a href="https://linkedin.com/in/arashizadi"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#linkedin" /></svg>LinkedIn</a>
+          <a href="https://github.com/arashizadi"><b class="logo" data-tool="github"></b>GitHub</a>
+          <a href="mailto:thisisarash@proton.me"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#mail" /></svg>Email</a>
+          <a href="/Arash_Izadi_Resume.pdf"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#file" /></svg>Resume</a>
         </p>
       </div>
+    </section>
 
-      <div class="col-md-6 text-md-end">
-        <!-- Top-right action row: button sits ABOVE the contact list, aligned right -->
-        <div class="header-actions mb-2">
-          <button type="button" class="btn btn-sm header-icon-button" onclick="window.open('/Arash_Izadi_Resume.pdf', '_blank');"
-            aria-label="Download one-page PDF resume" title="Download one-page PDF resume">
-            <i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>
-            <span class="visually-hidden">Download one-page PDF resume</span>
-          </button>
-          <button type="button" class="btn btn-sm header-icon-button" onclick="toggleMode()" data-theme-toggle
-            aria-label="Toggle dark mode" title="Toggle dark mode" aria-pressed="false">
-            <i class="bi bi-moon-fill" aria-hidden="true"></i>
-            <span class="visually-hidden">Toggle dark mode</span>
-          </button>
+    <section class="commander" id="bold-commander" aria-labelledby="bc-title">
+      <div>
+        <p class="bc-path" aria-hidden="true">~/bold-commander</p>
+        <h2 id="bc-title">Bold Commander</h2>
+        <p class="bc-text">A keyboard-first file manager for the terminal. Local drives, SSH hosts, Kubernetes pods, containers, and
+          cloud storage, all with the same keys.</p>
+        <p class="bc-facts">My personal project, written in Go. Free software under the GPL.</p>
+        <p class="bc-links"><a class="gold" href="/bc/">See Bold Commander</a><a href="/bc/#install"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#download" /></svg>Download 0.1.0</a></p>
+      </div>
+      <div class="bc-screen">
+        <div class="bc-term"><img src="/assets/bc-tour.webp" width="1526" height="3456" loading="lazy" decoding="async" alt="Bold Commander with a project folder in the left pane and the files inside a running Kubernetes pod in the right one" /><i></i><i></i></div>
+        <svg class="bc-patch" viewBox="0 0 256 256" aria-hidden="true">
+          <defs>
+            <path id="bc-arc-top" d="M39 128A89 89 0 0 1 217 128" />
+            <path id="bc-arc-bottom" d="M27 128A101 101 0 0 0 229 128" />
+          </defs>
+          <circle cx="128" cy="128" r="128" fill="#f5b425" />
+          <circle cx="128" cy="128" r="121" fill="#0f1f4b" />
+          <circle class="spin" cx="128" cy="128" r="115" fill="none" stroke="#f5b425" stroke-width="1.6" stroke-dasharray="3 2.4" />
+          <circle cx="128" cy="128" r="79" fill="#f5b425" />
+          <circle cx="128" cy="128" r="76" fill="#22c4e2" />
+          <path d="M74 89.5h46M74 99.5h38M74 109.5h50M136 89.5h42M136 99.5h48M136 109.5h30M74 169.5h44M136 169.5h40" stroke="#7fe3f4" stroke-opacity="0.55" stroke-width="3" />
+          <path d="M126 56V200M130 56V200" stroke="#7fe3f4" stroke-opacity="0.55" stroke-width="1.5" />
+          <text font-size="21" letter-spacing="3" fill="#f5f8fc"><textPath href="#bc-arc-top" startOffset="50%" text-anchor="middle">BOLD COMMANDER</textPath></text>
+          <text font-size="16" letter-spacing="4" fill="#f5b425"><textPath href="#bc-arc-bottom" startOffset="50%" text-anchor="middle">FILE MANAGER</textPath></text>
+          <path d="M32 124l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6ZM224 124l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6Z" fill="#f5b425" />
+          <g class="cap"><image href="/assets/bc-cap.svg" x="57.6" y="75" width="140.8" height="102.4" /></g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="hero bay" id="bay" aria-labelledby="bay-title">
+      <div class="bay-head">
+        <h2 id="bay-title">Pick a tool to see what I built with it</h2>
+        <p id="bay-status" role="status"></p>
+      </div>
+      <div class="bay-tools">
+        <div class="presets scroller" role="group" aria-label="Ready-made patches">
+          <button type="button" class="chip" data-preset="go,github-actions,jenkins,argocd,helm"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#rocket" /></svg>Delivery</button>
+          <button type="button" class="chip" data-preset="iam,linkerd,secrets-manager,kms,wiz"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#shield" /></svg>Security</button>
+          <button type="button" class="chip" data-preset="lambda,s3,ecr,iam,cloudwatch"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#cloud" /></svg>AWS</button>
+          <button type="button" class="chip" data-preset="scala,rails,python,postgresql"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#code" /></svg>Backend</button>
+          <button type="button" class="chip" data-preset="terraform,datadog,cloudwatch,splunk"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#pulse" /></svg>Operations</button>
         </div>
+        <div class="bay-actions">
+          <button type="button" class="chip solid" id="roll-out"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#rocket" /></svg><span>Roll out</span></button>
+          <button type="button" class="chip" id="copy-patch"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#link" /></svg><span>Copy link</span></button>
+          <button type="button" class="chip" id="remove-all"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#clear" /></svg><span>Remove all</span></button>
+        </div>
+      </div>
+      <div class="cloud" id="cloud">
+        <ul class="catalog" aria-label="Tools">
+          <li><button type="button" class="tile" data-tool="go"><i><b class="logo"></b></i><span>Go</span></button></li>
+          <li><button type="button" class="tile" data-tool="scala"><i><b class="logo"></b></i><span>Scala</span></button></li>
+          <li><button type="button" class="tile" data-tool="rails"><i><b class="logo"></b></i><span>Ruby on Rails</span></button></li>
+          <li><button type="button" class="tile" data-tool="python"><i><b class="logo"></b></i><span>Python</span></button></li>
+          <li><button type="button" class="tile" data-tool="postgresql"><i><b class="logo"></b></i><span>PostgreSQL</span></button></li>
+          <li><button type="button" class="tile" data-tool="terraform"><i><b class="logo"></b></i><span>Terraform</span></button></li>
+          <li><button type="button" class="tile" data-tool="github-actions"><i><b class="logo"></b></i><span>GitHub Actions</span></button></li>
+          <li><button type="button" class="tile" data-tool="jenkins"><i><b class="logo"></b></i><span>Jenkins</span></button></li>
+          <li><button type="button" class="tile" data-tool="docker"><i><b class="logo"></b></i><span>Docker</span></button></li>
+          <li><button type="button" class="tile" data-tool="helm"><i><b class="logo"></b></i><span>Helm</span></button></li>
+          <li><button type="button" class="tile" data-tool="argocd"><i><b class="logo"></b></i><span>ArgoCD</span></button></li>
+          <li><button type="button" class="tile" data-tool="devbox"><i><b class="logo"></b></i><span>Devbox</span></button></li>
+          <li><button type="button" class="tile" data-tool="kubernetes"><i><b class="logo"></b></i><span>Kubernetes</span></button></li>
+          <li><button type="button" class="tile" data-tool="linkerd"><i><b class="logo"></b></i><span>Linkerd</span></button></li>
+          <li><button type="button" class="tile" data-tool="iam"><i><b class="logo"></b></i><span>AWS IAM</span></button></li>
+          <li><button type="button" class="tile" data-tool="lambda"><i><b class="logo"></b></i><span>Lambda</span></button></li>
+          <li><button type="button" class="tile" data-tool="s3"><i><b class="logo"></b></i><span>S3</span></button></li>
+          <li><button type="button" class="tile" data-tool="secrets-manager"><i><b class="logo"></b></i><span>Secrets Manager</span></button></li>
+          <li><button type="button" class="tile" data-tool="kms"><i><b class="logo"></b></i><span>KMS</span></button></li>
+          <li><button type="button" class="tile" data-tool="ecr"><i><b class="logo"></b></i><span>ECR</span></button></li>
+          <li><button type="button" class="tile" data-tool="wiz"><i><b class="logo"></b></i><span>Wiz</span></button></li>
+          <li><button type="button" class="tile" data-tool="cloudwatch"><i><b class="logo"></b></i><span>CloudWatch</span></button></li>
+          <li><button type="button" class="tile" data-tool="datadog"><i><b class="logo"></b></i><span>Datadog</span></button></li>
+          <li><button type="button" class="tile" data-tool="splunk"><i><b class="logo"></b></i><span>Splunk</span></button></li>
+        </ul>
+        <div class="region">
+          <div class="traffic" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <ul class="sites" aria-label="Projects and roles">
+            <li><a class="site" href="#release">
+              <svg class="iso" viewBox="0 0 120 150" aria-hidden="true"><path class="pad" d="M60 78L112 108L60 138L8 108Z" /><g class="units"></g><g class="face"><use href="/assets/icons.svg#rocket" width="24" height="24" x="-12" y="-12" /></g></svg>
+              <span>Release pipeline</span></a></li>
+            <li><a class="site" href="#transfer">
+              <svg class="iso" viewBox="0 0 120 150" aria-hidden="true"><path class="pad" d="M60 78L112 108L60 138L8 108Z" /><g class="units"></g><g class="face"><use href="/assets/icons.svg#transfer" width="24" height="24" x="-12" y="-12" /></g></svg>
+              <span>Partner file transfer</span></a></li>
+            <li><a class="site" href="#gitops">
+              <svg class="iso" viewBox="0 0 120 150" aria-hidden="true"><path class="pad" d="M60 78L112 108L60 138L8 108Z" /><g class="units"></g><g class="face"><use href="/assets/icons.svg#branch" width="24" height="24" x="-12" y="-12" /></g></svg>
+              <span>VMs to GitOps</span></a></li>
+            <li><a class="site" href="#reliability">
+              <svg class="iso" viewBox="0 0 120 150" aria-hidden="true"><path class="pad" d="M60 78L112 108L60 138L8 108Z" /><g class="units"></g><g class="face"><use href="/assets/icons.svg#pulse" width="24" height="24" x="-12" y="-12" /></g></svg>
+              <span>Reliability</span></a></li>
+            <li><a class="site" href="#access">
+              <svg class="iso" viewBox="0 0 120 150" aria-hidden="true"><path class="pad" d="M60 78L112 108L60 138L8 108Z" /><g class="units"></g><g class="face"><use href="/assets/icons.svg#key" width="24" height="24" x="-12" y="-12" /></g></svg>
+              <span>Access control</span></a></li>
+            <li><a class="site" href="#cluster">
+              <svg class="iso" viewBox="0 0 120 150" aria-hidden="true"><path class="pad" d="M60 78L112 108L60 138L8 108Z" /><g class="units"></g><g class="face"><use href="/assets/icons.svg#shield" width="24" height="24" x="-12" y="-12" /></g></svg>
+              <span>Cluster security</span></a></li>
+            <li><a class="site" href="#scanning">
+              <svg class="iso" viewBox="0 0 120 150" aria-hidden="true"><path class="pad" d="M60 78L112 108L60 138L8 108Z" /><g class="units"></g><g class="face"><use href="/assets/icons.svg#scan" width="24" height="24" x="-12" y="-12" /></g></svg>
+              <span>Vulnerability fixes</span></a></li>
+            <li><a class="site" href="#monolith">
+              <svg class="iso" viewBox="0 0 120 150" aria-hidden="true"><path class="pad" d="M60 78L112 108L60 138L8 108Z" /><g class="units"></g><g class="face"><use href="/assets/icons.svg#cube" width="24" height="24" x="-12" y="-12" /></g></svg>
+              <span>Rails monolith</span></a></li>
+            <li><a class="site" href="#tooling">
+              <svg class="iso" viewBox="0 0 120 150" aria-hidden="true"><path class="pad" d="M60 78L112 108L60 138L8 108Z" /><g class="units"></g><g class="face"><use href="/assets/icons.svg#wrench" width="24" height="24" x="-12" y="-12" /></g></svg>
+              <span>Developer tooling</span></a></li>
+            <li><a class="site" href="#cost">
+              <svg class="iso" viewBox="0 0 120 150" aria-hidden="true"><path class="pad" d="M60 78L112 108L60 138L8 108Z" /><g class="units"></g><g class="face"><use href="/assets/icons.svg#down" width="24" height="24" x="-12" y="-12" /></g></svg>
+              <span>Cost audit</span></a></li>
+            <li><a class="site" href="#mvp">
+              <svg class="iso" viewBox="0 0 120 150" aria-hidden="true"><path class="pad" d="M60 78L112 108L60 138L8 108Z" /><g class="units"></g><g class="face"><use href="/assets/icons.svg#flag" width="24" height="24" x="-12" y="-12" /></g></svg>
+              <span>MVP launch</span></a></li>
+            <li><a class="site" href="#core">
+              <svg class="iso" viewBox="0 0 120 150" aria-hidden="true"><path class="pad" d="M60 78L112 108L60 138L8 108Z" /><g class="units"></g><g class="face"><use href="/assets/icons.svg#heart" width="24" height="24" x="-12" y="-12" /></g></svg>
+              <span>Core product</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-        <ul class="list-unstyled mb-0">
-          <li>
-            <i class="bi bi-globe2 me-2" aria-hidden="true"></i>
-            <a href="https://arashizadi.com" target="_blank" rel="noopener noreferrer">
-              arashizadi.com <span class="visually-hidden">(opens in new tab)</span>
-            </a>
-          </li>
+    <section class="band" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Work</h2>
+      <p class="scale">The platform is about <b class="nb"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#cube" /></svg>60</b> <b>microservices</b> in more than
+        <b class="nb"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#archive" /></svg>100</b> <b>repositories</b>. <b class="nb"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#users" /></svg>Five</b> <b>engineering
+          teams</b> ship on it, at roughly <b class="nb"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#rocket" /></svg>120</b> <b>deploys a week</b>.</p>
 
-          <li>
-            <i class="bi bi-envelope-fill me-2" aria-hidden="true"></i>
-            <a href="mailto:thisisarash@proton.me">thisisarash@proton.me</a>
-          </li>
+      <div class="stack">
+        <span class="anchor" id="scanning"></span>
+        <article class="panel" data-patch="scanning" style="--c:var(--violet);--n:0">
+          <div>
+            <h3><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#bot" /></svg>Agents that fix vulnerabilities</h3>
+            <p>Built an agentic system, from RFC to a working internal tool, that turns the findings of a weekly scan
+              into tested, reviewable fixes across dozens of services. Agents do the legwork, and an engineer approves
+              every merge.</p>
+            <p>Written in Go, it runs its agents on Amazon Bedrock and connects to the Atlassian and Slack APIs, our
+              release tooling, and GitHub as a GitHub App. Agents cannot publish anything themselves, and distilled
+              instructions let a smaller, lower-cost model do the work.</p>
+            <ul class="tags"><li data-tool="go"><b class="logo"></b>Go</li><li><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#cloud" /></svg>Amazon Bedrock</li><li data-tool="github-actions"><b class="logo"></b>GitHub Actions</li><li data-tool="ecr"><b class="logo"></b>ECR</li><li data-tool="wiz"><b class="logo"></b>Wiz</li></ul>
+          </div>
+          <div class="hunt" id="hunt">
+            <div class="cases" role="group" aria-label="Follow a finding">
+              <button type="button" class="chip ink" data-case="clean" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#check" /></svg>Clean fix</button>
+              <button type="button" class="chip ink" data-case="build" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#workflow" /></svg>Build fails</button>
+              <button type="button" class="chip ink" data-case="change" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#person" /></svg>Change requested</button>
+              <button type="button" class="chip ink" data-case="rule" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#shield" /></svg>Off limits</button>
+              <button type="button" class="chip ink" data-case="rebuild" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#cube" /></svg>Rebuild only</button>
+            </div>
+            <ol class="loop">
+              <li><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#scan" /></svg></i><b>Scan</b> finds a flaw in a service</li>
+              <li><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#file" /></svg></i><b>Ticket</b> opens in Jira for each service</li>
+              <li><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#bot" /></svg></i><b>Agent</b> traces the cause and proposes a fix</li>
+              <li><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#shield" /></svg></i><b>Guardrails</b> limit what the fix may touch</li>
+              <li><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#workflow" /></svg></i><b>Build</b> runs, with tests in an ephemeral environment</li>
+              <li><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#person" /></svg></i><b>Engineer</b> reviews, steers, and approves</li>
+              <li><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#rocket" /></svg></i><b>Release</b> carries the fix out</li>
+              <li><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#check" /></svg></i><b>New scan</b> confirms the flaw is gone</li>
+            </ol>
+            <p class="report" role="status">A simplified picture. Pick a case and follow the finding through.</p>
+          </div>
+          <svg class="ghost" aria-hidden="true"><use href="/assets/icons.svg#bot" /></svg>
+        </article>
 
-          <li>
-            <i class="bi bi-github me-2" aria-hidden="true"></i>
-            <a href="https://github.com/arashizadi" target="_blank" rel="noopener noreferrer">
-              github.com/arashizadi <span class="visually-hidden">(opens in new tab)</span>
-            </a>
-          </li>
+        <span class="anchor" id="release"></span>
+        <article class="panel" data-patch="release" style="--c:var(--yellow);--n:1">
+          <div>
+            <h3><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#rocket" /></svg>Release pipeline</h3>
+            <p>Built the release and promotion pipeline in Go on GitHub Actions, integrating the GitHub, Atlassian (Jira),
+              and ArgoCD APIs. Every promotion leaves an auditable trail, and it is now the standard release path across
+              the platform.</p>
+            <p>Rollouts are staged and gated on health checks, and one service or all of them can be rolled back
+              mid-deployment.</p>
+            <ul class="tags"><li data-tool="go"><b class="logo"></b>Go</li><li data-tool="github-actions"><b class="logo"></b>GitHub Actions</li><li data-tool="kubernetes"><b class="logo"></b>Kubernetes</li><li data-tool="argocd"><b class="logo"></b>ArgoCD</li></ul>
+          </div>
+          <div>
+          <figure class="race" id="race">
+            <figcaption><b>6&ndash;10 hours</b> down to <b>10&ndash;15 minutes</b></figcaption>
+            <dl>
+              <div><dt>Before</dt><dd><i class="low" style="--w:60%"></i><i class="high" style="--w:40%"></i></dd></div>
+              <div class="now"><dt>Now</dt><dd><i class="low" style="--w:1.7%"></i><i class="high" style="--w:.8%"></i></dd></div>
+            </dl>
+            <p class="axis" aria-hidden="true"><span style="left:0%">0 h</span><span style="left:20%">2 h</span><span style="left:40%">4 h</span><span style="left:60%">6 h</span><span style="left:80%">8 h</span><span style="left:100%">10 h</span></p>
+            <button type="button" class="chip ink" id="race-go" hidden><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#timer" /></svg><span>Race them</span></button>
+          </figure>
+          <ul class="doors">
+            <li><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#terminal" /></svg></i><b>Command line</b> written in Go, and also run as a long-lived service on Kubernetes</li>
+            <li><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#globe" /></svg></i><b>Web UI</b> built with Go templates and htmx</li>
+            <li><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#bot" /></svg></i><b>MCP server</b> lets people and AI agents do everything the tool can, with guidance for investigations and around common mistakes</li>
+          </ul>
+          </div>
+          <svg class="ghost" aria-hidden="true"><use href="/assets/icons.svg#rocket" /></svg>
+        </article>
 
-          <li>
-            <i class="bi bi-linkedin me-2" aria-hidden="true"></i>
-            <a href="https://linkedin.com/in/arashizadi" target="_blank" rel="noopener noreferrer">
-              linkedin.com/in/arashizadi <span class="visually-hidden">(opens in new tab)</span>
-            </a>
-          </li>
+        <span class="anchor" id="transfer"></span>
+        <article class="panel" data-patch="transfer" style="--c:var(--sky);--n:2">
+          <div>
+            <h3><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#transfer" /></svg>Partner file transfer</h3>
+            <p>Re-architected a mission-critical, self-managed SFTP subsystem onto AWS Transfer Family, provisioned with
+              Terraform and with separate credentials for each partner. All of its roughly 50 partners moved in one
+              month, with zero downtime.</p>
+            <ul class="tags"><li data-tool="python"><b class="logo"></b>Python</li><li data-tool="lambda"><b class="logo"></b>Lambda</li><li data-tool="secrets-manager"><b class="logo"></b>Secrets Manager</li><li data-tool="s3"><b class="logo"></b>S3</li><li data-tool="kms"><b class="logo"></b>KMS</li><li data-tool="terraform"><b class="logo"></b>Terraform</li><li data-tool="rails"><b class="logo"></b>Ruby on Rails</li></ul>
+          </div>
+          <ol class="flow n5">
+            <li><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#users" /></svg></i><b>Partner</b> connects over SFTP</li>
+            <li><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#transfer" /></svg></i><b>Transfer Family</b> takes the session</li>
+            <li><i><b class="logo" data-tool="lambda"></b></i><b>Lambda</b> checks credentials kept in Secrets Manager</li>
+            <li><i><b class="logo" data-tool="s3"></b></i><b>S3</b> stores the files, encrypted with KMS</li>
+            <li><i><b class="logo" data-tool="rails"></b></i><b>Rails</b> connects through a new AWS SDK library</li>
+          </ol>
+          <svg class="ghost" aria-hidden="true"><use href="/assets/icons.svg#transfer" /></svg>
+        </article>
+
+        <span class="anchor" id="gitops"></span>
+        <article class="panel" data-patch="gitops" style="--c:var(--mint);--n:3">
+          <div>
+            <h3><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#branch" /></svg>From VMs to GitOps</h3>
+            <p>Containerized legacy VM-based workloads and standardized their Helm deployments, which moved manual
+              releases onto a GitOps pipeline.</p>
+            <ul class="tags"><li data-tool="docker"><b class="logo"></b>Docker</li><li data-tool="helm"><b class="logo"></b>Helm</li><li data-tool="argocd"><b class="logo"></b>ArgoCD</li><li data-tool="kubernetes"><b class="logo"></b>Kubernetes</li></ul>
+          </div>
+          <ol class="flow n4">
+            <li><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#server" /></svg></i><b>VM</b> runs a legacy workload, released by hand</li>
+            <li><i><b class="logo" data-tool="docker"></b></i><b>Docker</b> packages it as an image</li>
+            <li><i><b class="logo" data-tool="helm"></b></i><b>Helm</b> describes the deployment one standard way</li>
+            <li><i><b class="logo" data-tool="argocd"></b></i><b>ArgoCD</b> syncs it from Git to Kubernetes</li>
+          </ol>
+          <svg class="ghost" aria-hidden="true"><use href="/assets/icons.svg#branch" /></svg>
+        </article>
+
+        <span class="anchor" id="reliability"></span>
+        <article class="panel" data-patch="reliability" style="--c:var(--coral);--n:4">
+          <div>
+            <h3><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#pulse" /></svg>Reliability</h3>
+            <p>Ran disaster-recovery drills in production, including shutting down a whole availability zone, with no
+              outage. Managed AWS with Terraform, expanded Datadog and CloudWatch dashboards and alerting, and served on
+              the platform on-call rotation, leading incident response and root-cause analysis.</p>
+            <p>I write and run the yearly disaster-recovery runbook, with checks before and after, rollback steps, and
+              database restores.</p>
+            <ul class="tags"><li data-tool="terraform"><b class="logo"></b>Terraform</li><li data-tool="datadog"><b class="logo"></b>Datadog</li><li data-tool="cloudwatch"><b class="logo"></b>CloudWatch</li></ul>
+          </div>
+          <div class="zones" id="zones">
+            <p class="source"><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#globe" /></svg></i>Traffic</p>
+            <svg class="feeds" viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true">
+              <g><path d="M150 0C150 50 50 25 50 80" /><path class="go" d="M150 0C150 50 50 25 50 80" /></g>
+              <g><path d="M150 0V80" /><path class="go" d="M150 0V80" /></g>
+              <g><path d="M150 0C150 50 250 25 250 80" /><path class="go" d="M150 0C150 50 250 25 250 80" /></g>
+            </svg>
+            <ul>
+              <li><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#server" /></svg><b>Zone A</b><button type="button" class="chip ink" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#power" /></svg><span>Shut down</span></button></li>
+              <li><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#server" /></svg><b>Zone B</b><button type="button" class="chip ink" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#power" /></svg><span>Shut down</span></button></li>
+              <li><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#server" /></svg><b>Zone C</b><button type="button" class="chip ink" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#power" /></svg><span>Shut down</span></button></li>
+            </ul>
+            <p class="report" role="status">A simplified picture of the drill. Shut a zone down and watch the traffic move.</p>
+          </div>
+          <svg class="ghost" aria-hidden="true"><use href="/assets/icons.svg#pulse" /></svg>
+        </article>
+      </div>
+
+      <div class="more">
+        <article id="access" data-patch="access" style="--c:var(--orange)">
+          <i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#key" /></svg></i>
+          <h3>Access control</h3>
+          <p>Designed scoped, least-privilege authorization for engineers and services in a SOC 2 and HIPAA
+            environment, including just-in-time admin access and per-resource visibility. It retired static AWS keys and
+            standing admin access.</p>
+          <ul class="tags"><li data-tool="iam"><b class="logo"></b>AWS IAM</li></ul>
+        </article>
+        <article id="cluster" data-patch="cluster" style="--c:var(--violet)">
+          <i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#shield" /></svg></i>
+          <h3>Cluster security</h3>
+          <p>Hardened EKS with IAM Roles for Service Accounts, VPC CIDR controls, and least-privilege IAM. Linkerd
+            policies enforce mTLS between all services.</p>
+          <ul class="tags"><li data-tool="kubernetes"><b class="logo"></b>Kubernetes</li><li data-tool="iam"><b class="logo"></b>AWS IAM</li><li data-tool="linkerd"><b class="logo"></b>Linkerd</li></ul>
+        </article>
+        <article id="image-scan" style="--c:var(--pink)">
+          <i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#scan" /></svg></i>
+          <h3>Code and image scanning</h3>
+          <p>Built a weekly vulnerability scan of container images with results in Slack, so older images are patched
+            against a refreshed CVE database and pass Wiz compliance scans. CodeQL and Dependabot check the code in
+            CI.</p>
+        </article>
+        <article id="monolith" data-patch="monolith" style="--c:var(--coral)">
+          <i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#cube" /></svg></i>
+          <h3>Rails monolith modernization</h3>
+          <p>Migrated the core monolith's database across AWS regions, replaced legacy job systems with Solid Queue
+            and Kubernetes-native jobs, and rewrote jQuery views as modern Rails templates.</p>
+          <ul class="tags"><li data-tool="rails"><b class="logo"></b>Ruby on Rails</li><li data-tool="kubernetes"><b class="logo"></b>Kubernetes</li></ul>
+        </article>
+        <article id="cost" data-patch="cost" style="--c:var(--mint)">
+          <i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#down" /></svg></i>
+          <h3>Cost audit</h3>
+          <p>Led an account-wide audit that materially reduced AWS spend through ECR lifecycle policies, log-volume
+            reduction, right-sizing, and decommissioning of idle resources.</p>
+          <ul class="tags"><li data-tool="ecr"><b class="logo"></b>ECR</li></ul>
+        </article>
+        <article id="agents" style="--c:var(--sky)">
+          <i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#bot" /></svg></i>
+          <h3>Working with AI agents</h3>
+          <p>I use AI coding agents every day, and hold what they write to the same review standard as any other
+            change.</p>
+        </article>
+        <article class="wide" id="tooling" data-patch="tooling" style="--c:var(--yellow)">
+          <div>
+            <i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#wrench" /></svg></i>
+            <h3>Developer tooling</h3>
+            <ul class="tags"><li data-tool="github-actions"><b class="logo"></b>GitHub Actions</li><li data-tool="jenkins"><b class="logo"></b>Jenkins</li><li data-tool="devbox"><b class="logo"></b>Devbox</li></ul>
+          </div>
+          <ul class="points">
+            <li><b class="logo" data-tool="github"></b>Administered GitHub for 100+ repositories: branch protection, CODEOWNERS, required checks, and secret scanning.</li>
+            <li><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#archive" /></svg>Migrated hundreds of repositories between GitHub organizations with their history intact.</li>
+            <li><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#transfer" /></svg>Moved CI from Jenkins to GitHub Actions and packages from JFrog Artifactory to GitHub Packages.</li>
+            <li><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#workflow" /></svg>Built a shared library of reusable GitHub Actions workflows.</li>
+            <li><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#terminal" /></svg>Drove Devbox adoption across the engineering organization with a documented bootstrap and self-service onboarding.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="band backend" id="backend" aria-labelledby="backend-title">
+      <div class="two">
+        <div>
+          <h2 id="backend-title">Backend</h2>
+          <p class="big">Send a request and follow it through the services.</p>
+        </div>
+        <ul class="facts">
+          <li><b class="logo" data-tool="scala"></b>Ran 24/7 Scala microservices for state-government healthcare clients.</li>
+          <li><b class="logo" data-tool="postgresql"></b>Built PostgreSQL-backed REST APIs.</li>
+          <li><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#workflow" /></svg>Designed event-driven logic for a HIPAA-regulated launch.</li>
+          <li><b class="logo" data-tool="rails"></b>Moved a Rails monolith to Solid Queue and Kubernetes-native jobs.</li>
         </ul>
       </div>
-    </div>
-    <hr class="my-4">
+      <div class="lab" id="lab">
+        <div class="lab-bar" role="group" aria-label="Requests">
+          <button type="button" class="chip" data-send="read"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#search" /></svg>Read a record</button>
+          <button type="button" class="chip" data-send="event"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#transfer" /></svg>Submit an event</button>
+          <button type="button" class="chip" data-send="job"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#timer" /></svg>Run a job</button>
+          <button type="button" class="chip fault" id="slow-db" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#wrench" /></svg><span>Slow the database</span></button>
+        </div>
+        <ol class="nodes" id="nodes" aria-label="Services">
+          <li data-node="client"><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#person" /></svg></i><b>Client</b><span>sends the request</span></li>
+          <li data-node="api"><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#shield" /></svg></i><b>API</b><span>checks who is asking</span></li>
+          <li data-node="service"><i><b class="logo" data-tool="scala"></b></i><b>Service</b><span>applies the rules</span></li>
+          <li data-node="worker"><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#cube" /></svg></i><b>Worker</b><span>does the slow part later</span></li>
+          <li data-node="queue"><i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#layers" /></svg></i><b>Queue</b><span>holds work until ready</span></li>
+          <li data-node="db"><i><b class="logo" data-tool="postgresql"></b></i><b>Database</b><span>keeps the record</span></li>
+        </ol>
+        <div class="readout">
+          <div class="spans">
+            <h3>Trace</h3>
+            <ol id="spans"></ol>
+            <p class="verdict" id="verdict" role="status">Every request leaves a trace. Pick one above.</p>
+          </div>
+          <div class="logs">
+            <h3>Logs</h3>
+            <ol id="logs"></ol>
+          </div>
+        </div>
+        <p class="note">A simplified model. The timings are made up.</p>
+      </div>
+      <p class="links">
+        <a href="#mvp"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#flag" /></svg>MVP launch</a>
+        <a href="#core"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#heart" /></svg>Core product</a>
+        <a href="#monolith"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#cube" /></svg>Rails monolith</a>
+      </p>
+    </section>
 
-    <p class="intro mb-0">
-      I build and run the platform other engineers ship on: AWS and Kubernetes infrastructure, release pipelines,
-      access control, and observability for HIPAA- and SOC 2-regulated healthcare products. I came to software
-      from music production and live A/V work, which is probably why I care so much about tooling that gets out
-      of people's way. Most weeks you will find me writing Go, Terraform, or Rails, reviewing pull requests, or
-      running platform office hours.
+    <section class="band tint" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Career</h2>
+      <p class="lede">Most weeks you will find me writing Go, Terraform, or Rails, reviewing pull requests, or running
+        platform office hours.</p>
+
+      <div class="strip" id="strip" role="group" aria-label="Career timeline, 2012 to today">
+        <div class="lane">
+          <a class="clip" href="#music" style="--a:2012;--b:2021.97;--c:var(--pink)"><svg class="wave" viewBox="0 0 540 40" preserveAspectRatio="none" aria-hidden="true"><path d="M3 1.7v36.6M9 2.4v35.2M15 13.3v13.4M21 13.3v13.4M27 6.1v27.8M33 8v24M39 9.5v21M45 13.3v13.4M51 11.9v16.2M57 12.9v14.2M63 14v12M69 16.8v6.4M75 14.7v10.6M81 14v12M87 10.9v18.2M93 7.6v24.8M99 6.8v26.4M105 9.6v20.8M111 9.9v20.2M117 11.2v17.6M123 13.4v13.2M129 13.3v13.4M135 7.7v24.6M141 9.2v21.6M147 8.2v23.6M153 1.5v37M159 6.2v27.6M165 5.8v28.4M171 10.1v19.8M177 12.9v14.2M183 9.4v21.2M189 12v16M195 8.1v23.8M201 3.4v33.2M207 7.7v24.6M213 13.2v13.6M219 7.5v25M225 9.4v21.2M231 11v18M237 11v18M243 13v14M249 13.8v12.4M255 15.1v9.8M261 10.3v19.4M267 9.1v21.8M273 14.4v11.2M279 8.6v22.8M285 8v24M291 9.7v20.6M297 8.4v23.2M303 8.2v23.6M309 2.6v34.8M315 7.2v25.6M321 2.7v34.6M327 8.5v23M333 1.6v36.8M339 1.3v37.4M345 7.1v25.8M351 5.8v28.4M357 1.7v36.6M363 4.6v30.8M369 7.9v24.2M375 11.4v17.2M381 10.7v18.6M387 7.4v25.2M393 13.3v13.4M399 7.4v25.2M405 13.6v12.8M411 9.7v20.6M417 14.7v10.6M423 12v16M429 14.2v11.6M435 14.2v11.6M441 13.2v13.6M447 11.4v17.2M453 10.9v18.2M459 12.5v15M465 12.8v14.4M471 9.2v21.6M477 4v32M483 6.7v26.6M489 12.7v14.6M495 3.3v33.4M501 4.1v31.8M507 1.4v37.2M513 10.5v19M519 3.3v33.4M525 12.3v15.4M531 4.8v30.4M537 9.8v20.4"/></svg><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#music" /></svg><em>Music and live A/V</em></span></a>
+          <a class="clip" href="#core" style="--a:2022.083;--b:2023.5;--c:var(--sky)"><svg class="wave" viewBox="0 0 96 40" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11.5v17M9 11.7v16.6M15 8.7v22.6M21 14v12M27 16.9v6.2M33 10.8v18.4M39 1.7v36.6M45 3v34M51 6.9v26.2M57 15.7v8.6M63 11v18M69 10.3v19.4M75 10.8v18.4M81 12.8v14.4M87 14.6v10.8M93 10v20"/></svg><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#heart" /></svg><em>Core product</em></span></a>
+          <a class="clip" href="#mvp" style="--a:2023.5;--b:2024.167;--c:var(--mint)"><svg class="wave" viewBox="0 0 48 40" preserveAspectRatio="none" aria-hidden="true"><path d="M3 5.3v29.4M9 13v14M15 4v32M21 3.5v33M27 11.1v17.8M33 1.1v37.8M39 15.1v9.8M45 10.1v19.8"/></svg><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#flag" /></svg><em>MVP</em></span></a>
+          <a class="clip" href="#platform" style="--a:2024.167;--b:2026.083;--c:var(--orange)"><svg class="wave" viewBox="0 0 120 40" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10.8v18.4M9 11.7v16.6M15 10v20M21 10.2v19.6M27 13v14M33 5.6v28.8M39 10.6v18.8M45 12.7v14.6M51 13.2v13.6M57 6v28M63 9.7v20.6M69 2.8v34.4M75 5.8v28.4M81 12.2v15.6M87 14.8v10.4M93 9.5v21M99 11.6v16.8M105 5.9v28.2M111 3.2v33.6M117 11.7v16.6"/></svg><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#layers" /></svg><em>Platform</em></span></a>
+          <a class="clip" href="#senior" style="--a:2026.083;--b:2026.98;--c:var(--yellow)" id="clip-now"><svg class="wave" viewBox="0 0 60 40" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10.1v19.8M9 7.3v25.4M15 14.5v11M21 4v32M27 13.4v13.2M33 15.5v9M39 1.5v37M45 10.9v18.2M51 13v14M57 9.6v20.8"/></svg><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#briefcase" /></svg><em>Senior</em></span></a>
+          <div class="head" id="playhead" aria-hidden="true"></div>
+        </div>
+        <ol class="ruler" aria-hidden="true"><li style="--a:2012">2012</li><li style="--a:2014">2014</li><li style="--a:2016">2016</li><li style="--a:2018">2018</li><li style="--a:2020">2020</li><li style="--a:2022">2022</li><li style="--a:2024">2024</li><li style="--a:2026">2026</li></ol>
+      </div>
+
+      <ol class="roles">
+        <li id="senior" data-from="2026.083" data-to="now" style="--c:var(--yellow)">
+          <p class="when"><i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#briefcase" /></svg></i>Feb 2026 &ndash; Present</p>
+          <div>
+            <h3>Senior Software Engineer, Platform &amp; Infrastructure</h3>
+            <p class="org">RVO Health</p>
+            <ul>
+              <li>Own platform and release engineering for the five engineering teams on the platform.</li>
+              <li>Built an agentic system, in Go on Amazon Bedrock, that investigates and fixes security vulnerabilities
+                across dozens of services, with strict guardrails and an engineer approving every merge.</li>
+              <li>Member of the tech-leads group that reviews architecture and pull requests platform-wide.</li>
+              <li>Write RFCs and architecture proposals, including a design for AWS Bedrock-assisted on-call triage
+                that correlates Jira incidents with Datadog signals.</li>
+              <li>Mentor engineers through weekly platform office hours attended by junior and senior engineers and
+                project managers.</li>
+            </ul>
+            <p class="links"><a href="#scanning"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#bot" /></svg>Vulnerability fixes</a><a href="#transfer"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#transfer" /></svg>Partner file transfer</a><a href="#access"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#key" /></svg>Access
+                control</a><a href="#monolith"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#cube" /></svg>Rails monolith</a><a href="#cost"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#down" /></svg>Cost audit</a></p>
+          </div>
+        </li>
+        <li id="platform" data-from="2024.167" data-to="2026.083" style="--c:var(--orange)">
+          <p class="when"><i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#layers" /></svg></i>Mar 2024 &ndash; Feb 2026</p>
+          <div>
+            <h3>Senior Associate Platform Engineer</h3>
+            <p class="org">RVO Health</p>
+            <ul>
+              <li>Built the platform's release, security, and developer tooling.</li>
+              <li>Launched the weekly platform office hours.</li>
+            </ul>
+            <p class="links"><a href="#release"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#rocket" /></svg>Release pipeline</a><a href="#gitops"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#branch" /></svg>VMs to
+                GitOps</a><a href="#reliability"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#pulse" /></svg>Reliability</a><a href="#cluster"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#shield" /></svg>Cluster
+                security</a><a href="#image-scan"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#scan" /></svg>Image scanning</a><a href="#tooling"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#wrench" /></svg>Developer
+                tooling</a></p>
+          </div>
+        </li>
+        <li id="mvp" data-patch="mvp" data-from="2023.5" data-to="2024.167" style="--c:var(--mint)">
+          <p class="when"><i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#flag" /></svg></i>Jul 2023 &ndash; Mar 2024</p>
+          <div>
+            <h3>Senior Associate Software Engineer, MVP Launch Team</h3>
+            <p class="org">RVO Health</p>
+            <ul>
+              <li>Shipped a HIPAA-regulated B2B and B2C MVP on schedule with a 10-person team, designing and
+                implementing Scala backend services and event-driven business logic.</li>
+              <li>Produced system diagrams and technical documentation for complex feature flows to align engineers and
+                stakeholders.</li>
+              <li>Supported production readiness through code reviews, on-call rotations, incident response, and hotfix
+                releases.</li>
+            </ul>
+            <ul class="tags"><li data-tool="scala"><b class="logo"></b>Scala</li></ul>
+          </div>
+        </li>
+        <li id="core" data-patch="core" data-from="2022.083" data-to="2023.5" style="--c:var(--sky)">
+          <p class="when"><i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#heart" /></svg></i>Feb 2022 &ndash; Jul 2023</p>
+          <div>
+            <h3>Associate Software Engineer, Core Product</h3>
+            <p class="org">Optum, then RVO Health</p>
+            <ul>
+              <li>Joined through Optum's Technology Development Program and converted to a full-time offer after the
+                first rotation. The team moved into RVO Health, the Optum and Red Ventures joint venture, in November
+                2022.</li>
+              <li>Operated and debugged 24/7 production Scala microservices for state-government healthcare clients
+                under SLA, with Splunk and Datadog for diagnosis and operational visibility.</li>
+              <li>Built PostgreSQL-backed REST APIs and drove root-cause-analysis fixes that reduced incident
+                recurrence.</li>
+            </ul>
+            <ul class="tags"><li data-tool="scala"><b class="logo"></b>Scala</li><li data-tool="postgresql"><b class="logo"></b>PostgreSQL</li><li data-tool="splunk"><b class="logo"></b>Splunk</li><li data-tool="datadog"><b class="logo"></b>Datadog</li></ul>
+          </div>
+        </li>
+        <li id="music" data-from="2012" data-to="2022" style="--c:var(--pink)">
+          <p class="when"><i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#music" /></svg></i>2012 &ndash; 2021</p>
+          <div>
+            <h3>Before engineering</h3>
+            <p class="org">Music, live A/V, and business development</p>
+            <p>I came to software from music production and live A/V work, which is probably why I care so much about
+              tooling that gets out of people's way. It is also why this page has a patch bay.</p>
+            <ul>
+              <li>Composed and produced music for clients, ran live A/V for a CUNY campus media-services office, and
+                handled business development at ZenoRadio, an internet radio startup, where I launched and ran several
+                revenue projects.</li>
+              <li>Changed careers through CUNY City Tech's Emerging Media Technology program and Optum's Technology
+                Development Program.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="band red" id="talk" aria-labelledby="talk-title">
+      <div class="talk">
+        <div>
+          <h2 id="talk-title">Talk</h2>
+          <p class="big">Reproducible developer environments, faster onboarding, and consistent CI.</p>
+          <p class="fact"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#users" /></svg>Intuit Open Source Meetup, Platform Engineering &amp; AI</p>
+          <p class="fact"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#pin" /></svg>San Diego, April 2026</p>
+          <p class="fact"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#external" /></svg><a href="https://vimeo.com/1187943347?fl=pl&amp;fe=sh#t=35m40s">Watch on Vimeo</a></p>
+        </div>
+        <div class="screen" id="screen">
+          <a href="https://vimeo.com/1187943347?fl=pl&amp;fe=sh#t=35m40s" id="play">
+            <span class="slide">What is Devbox and why you need it?</span>
+            <svg class="wave" viewBox="0 0 504 40" preserveAspectRatio="none" aria-hidden="true"><path d="M3 7.1v25.8M9 5.8v28.4M15 1.3v37.4M21 7.4v25.2M27 7.3v25.4M33 6.8v26.4M39 11.9v16.2M45 9v22M51 8.6v22.8M57 8v24M63 14.8v10.4M69 13.8v12.4M75 16v8M81 12.6v14.8M87 14.3v11.4M93 16.8v6.4M99 10.2v19.6M105 8.9v22.2M111 10.2v19.6M117 9.5v21M123 13.1v13.8M129 14.2v11.6M135 8.1v23.8M141 13v14M147 11.1v17.8M153 10.2v19.6M159 12.7v14.6M165 7v26M171 7.3v25.4M177 2.1v35.8M183 6.5v27M189 5.2v29.6M195 7.4v25.2M201 6v28M207 8.9v22.2M213 11.4v17.2M219 5v30M225 6.2v27.6M231 8.7v22.6M237 10.9v18.2M243 14.5v11M249 15.8v8.4M255 16.2v7.6M261 16.6v6.8M267 11.6v16.8M273 13.1v13.8M279 8.6v22.8M285 11.6v16.8M291 5.3v29.4M297 5.4v29.2M303 14v12M309 11.2v17.6M315 2.4v35.2M321 7.4v25.2M327 0.6v38.8M333 7.9v24.2M339 12.1v15.8M345 4.9v30.2M351 3.2v33.6M357 9.9v20.2M363 12.4v15.2M369 9.8v20.4M375 3.3v33.4M381 6.4v27.2M387 13.6v12.8M393 12.9v14.2M399 14.8v10.4M405 15.6v8.8M411 11.5v17M417 16.1v7.8M423 15v10M429 14.5v11M435 15.3v9.4M441 10.6v18.8M447 14.5v11M453 9.3v21.4M459 13.6v12.8M465 9.9v20.2M471 11.6v16.8M477 10.5v19M483 1.6v36.8M489 3.2v33.6M495 9.2v21.6M501 1.6v36.8"/></svg>
+            <span class="go"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#play" /></svg>Play talk, from 35:40</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="skills" aria-labelledby="skills-title">
+      <div class="split">
+        <div>
+          <h2 id="skills-title">Skills and tools</h2>
+          <dl class="skills">
+            <div style="--c:var(--orange)"><dt><i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#cloud" /></svg></i>Cloud</dt><dd>AWS: EKS, EC2, Lambda, S3, RDS, IAM, KMS, Secrets Manager, Transfer Family, CloudWatch, Bedrock</dd></div>
+            <div style="--c:var(--sky)"><dt><i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#layers" /></svg></i>Platform</dt><dd>Kubernetes, Helm, ArgoCD, Docker, Linkerd, Terraform and infrastructure as code</dd></div>
+            <div style="--c:var(--violet)"><dt><i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#shield" /></svg></i>Security</dt><dd>Least-privilege IAM, IRSA, mTLS, Wiz, CodeQL, Dependabot, secret scanning, SOC 2 and HIPAA environments</dd></div>
+            <div style="--c:var(--yellow)"><dt><i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#rocket" /></svg></i>Delivery</dt><dd>GitHub Actions, GitHub administration, GitOps, Jenkins, GitHub Packages, JFrog Artifactory, Devbox</dd></div>
+            <div style="--c:var(--coral)"><dt><i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#pulse" /></svg></i>Operations</dt><dd>Datadog, Splunk, CloudWatch, on-call, incident response, root-cause analysis, disaster-recovery drills</dd></div>
+            <div style="--c:var(--mint)"><dt><i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#code" /></svg></i>Languages</dt><dd>Go, Scala, Ruby on Rails, Python, Bash, SQL (PostgreSQL)</dd></div>
+            <div style="--c:var(--pink)"><dt><i class="disc"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#book" /></svg></i>Practices</dt><dd>REST APIs, event-driven services, system design, RFCs, architecture reviews, code review, mentoring, Agile and Kanban, agentic systems, MCP servers, AI-assisted engineering workflows and LLM tooling</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h2>Education</h2>
+          <ul class="plain">
+            <li><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#cap" /></svg><b>M.S. in Computer Science</b>University of Colorado Boulder, in progress (part-time)</li>
+            <li><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#cap" /></svg><b>B.Tech. in Emerging Media Technology</b>CUNY New York City College of Technology, 2021 (Dean's List)</li>
+            <li><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#music" /></svg><b>A.A.S. in Music Production</b>CUNY Queensborough Community College, 2018</li>
+            <li><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#badge" /></svg><b>Azure Fundamentals and Azure AI Fundamentals</b>Microsoft Certified, 2020</li>
+          </ul>
+          <h2>Honors and community</h2>
+          <ul class="plain">
+            <li><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#trophy" /></svg><b>2nd place, US-China Young Maker Competition 2026</b>Shanghai. Side-project contributor to
+              AccessFirst, a PhD research team's AI chat service for mental-health treatment navigation in LA County: set
+              up the Kubernetes environment, Helm charts, RFCs, and repository management.</li>
+            <li><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#users" /></svg><b>Meetups</b>Active in open source and engineering meetups across San Diego, Irvine, and Los
+              Angeles.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band studio" id="studio" aria-labelledby="studio-title">
+      <div class="studio-head">
+        <div>
+          <h2 id="studio-title">The audio side</h2>
+          <p>I produced music before I wrote software. In 2021, while at City Tech, I built a synthesizer and step sequencer
+            in vanilla JavaScript on the Web Audio API. This is a small version made for this page: patch each sound
+            into an effect, then change the beat.</p>
+          <p>I still make music: I sample records into beats and design my own synth patches.</p>
+        </div>
+        <div class="deck" id="deck" hidden>
+          <button type="button" class="chip solid" id="beat-play" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#play" /></svg><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#stop" /></svg><span>Play</span></button>
+          <label class="tempo"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#timer" /></svg><span>Tempo</span><input type="range" id="tempo" min="70" max="150" value="104" /><output for="tempo" id="bpm">104</output></label>
+          <label class="tempo"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#pulse" /></svg><span>Sample rate</span><select id="rate" autocomplete="off"><option value="0">Match my device</option><option value="44100">44,100 Hz</option><option value="48000" selected>48,000 Hz</option><option value="96000">96,000 Hz</option><option value="192000">192,000 Hz</option></select></label>
+          <button type="button" class="chip" id="beat-shuffle"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#shuffle" /></svg><span>Shuffle</span></button>
+          <button type="button" class="chip" id="beat-clear"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#clear" /></svg><span>Clear</span></button>
+        </div>
+      </div>
+      <div class="desk">
+        <div class="patch" id="patch" hidden>
+          <div class="rack" id="rack">
+            <svg class="cables" id="cables" aria-hidden="true"></svg>
+            <ul class="tools" aria-label="Sounds">
+            <li><button type="button" class="jack" data-from="lead" style="--plug:var(--violet)" aria-pressed="false"><span>Lead</span><i><b><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#music" /></svg></b></i></button></li>
+            <li><button type="button" class="jack" data-from="bass" style="--plug:var(--sky)" aria-pressed="false"><span>Bass</span><i><b><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#music" /></svg></b></i></button></li>
+            <li><button type="button" class="jack" data-from="hat" style="--plug:var(--mint)" aria-pressed="false"><span>Hat</span><i><b><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#pulse" /></svg></b></i></button></li>
+            <li><button type="button" class="jack" data-from="snare" style="--plug:var(--coral)" aria-pressed="false"><span>Snare</span><i><b><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#pulse" /></svg></b></i></button></li>
+            <li><button type="button" class="jack" data-from="kick" style="--plug:var(--yellow)" aria-pressed="false"><span>Kick</span><i><b><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#pulse" /></svg></b></i></button></li>
+            </ul>
+            <ul class="outs" aria-label="Effects">
+            <li><button type="button" class="jack" data-to="dry"><i><b><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#dry" /></svg></b></i><span>Dry</span></button></li>
+            <li><button type="button" class="jack" data-to="filter"><i><b><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#sliders" /></svg></b></i><span>Filter</span></button></li>
+            <li><button type="button" class="jack" data-to="echo"><i><b><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#branch" /></svg></b></i><span>Echo</span></button></li>
+            <li><button type="button" class="jack" data-to="reverb"><i><b><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#cloud" /></svg></b></i><span>Reverb</span></button></li>
+            <li><button type="button" class="jack" data-to="drive"><i><b><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#power" /></svg></b></i><span>Drive</span></button></li>
+            </ul>
+          </div>
+          <div class="wiring">
+            <p id="wiring" role="status">Drag from a sound to an effect, or pick one, then the other. Click a cable to remove it.</p>
+            <button type="button" class="chip" id="unplug"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#unplug" /></svg><span>Remove all cables</span></button>
+          </div>
+        </div>
+        <div class="scroller"><div class="pads" id="pads" role="group" aria-label="Step sequencer: arrow keys move, Space toggles a pad"></div></div>
+      </div>
+      <noscript><p>The instrument needs JavaScript.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="band end" id="contact">
+    <h2>Contact</h2>
+    <p class="mail"><a href="mailto:thisisarash@proton.me">thisisarash@proton.me</a>
+      <button type="button" class="btn" id="copy-mail" hidden><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#copy" /></svg><span>Copy email</span></button></p>
+    <p class="actions">
+      <a class="btn main" href="/Arash_Izadi_Resume.pdf"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#file" /></svg>Resume (PDF)</a>
+      <a class="btn" href="https://linkedin.com/in/arashizadi"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#linkedin" /></svg>LinkedIn</a>
+      <a class="btn" href="https://github.com/arashizadi"><b class="logo" data-tool="github"></b>GitHub</a>
+      <a class="btn" href="/assets/arash-izadi.vcf" download><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#card" /></svg>Save contact card</a>
     </p>
-  </div>
-
-  <!-- Professional Timeline Section -->
-  <div class="container my-5">
-    <h2 class="mb-4">Professional Timeline</h2>
-
-    <div class="accordion" id="timelineAccordion">
-      <!-- Feb 2026 - Present: Senior Software Engineer -->
-      <div class="accordion-item">
-        <h3 class="accordion-header" id="headingSenior">
-          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSenior"
-            aria-expanded="true" aria-controls="collapseSenior">
-            RVO Health &mdash; Senior Software Engineer, Platform &amp; Infrastructure&nbsp;<span class="role-dates">(Feb 2026 &ndash; Present)</span>
-          </button>
-        </h3>
-        <div id="collapseSenior" class="accordion-collapse collapse show" aria-labelledby="headingSenior"
-          data-bs-parent="#timelineAccordion">
-          <div class="accordion-body">
-            <ul>
-              <li>Own platform and release engineering for ~60 microservices across 100+ repositories serving five engineering teams; member of the tech-leads group that reviews architecture and pull requests platform-wide.</li>
-              <li>Re-architected a mission-critical self-managed SFTP subsystem onto AWS Transfer Family with Lambda authentication, per-partner credentials in Secrets Manager, S3 storage, and KMS encryption, provisioned with Terraform and integrated into Rails through a new AWS SDK library.</li>
-              <li>Led an account-wide cost audit that materially reduced AWS spend through ECR lifecycle policies, log-volume reduction, right-sizing, and decommissioning of idle resources.</li>
-              <li>Designed scoped, least-privilege authorization for engineers and services, including just-in-time admin access and per-resource visibility, in a SOC 2 and HIPAA environment.</li>
-              <li>Modernized the core Rails monolith: migrated its database across AWS regions, replaced legacy job systems with Solid Queue and Kubernetes-native jobs, and rewrote jQuery views as modern Rails templates.</li>
-              <li>Write RFCs and architecture proposals, including a design for AWS Bedrock-assisted on-call triage that correlates Jira incidents with Datadog signals.</li>
-              <li>Mentor engineers through weekly platform office hours attended by junior and senior engineers and project managers.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <!-- Mar 2024 - Feb 2026: Senior Associate Platform Engineer -->
-      <div class="accordion-item">
-        <h3 class="accordion-header" id="headingSRE">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-            data-bs-target="#collapseSRE" aria-expanded="false" aria-controls="collapseSRE">
-            RVO Health &mdash; Senior Associate Platform Engineer&nbsp;<span class="role-dates">(Mar 2024 &ndash; Feb 2026)</span>
-          </button>
-        </h3>
-        <div id="collapseSRE" class="accordion-collapse collapse" aria-labelledby="headingSRE"
-          data-bs-parent="#timelineAccordion">
-          <div class="accordion-body">
-            <ul>
-              <li>Built the release and promotion pipeline in Go on GitHub Actions, integrating the GitHub and Jira APIs: promotion time cut from hours to minutes (~95%) with a fully auditable trail; adopted as the standard release path across the platform.</li>
-              <li>Hardened EKS with IAM Roles for Service Accounts, VPC CIDR controls, and least-privilege IAM, and enforced service-to-service mTLS with Linkerd policies across all services.</li>
-              <li>Built weekly ECR image vulnerability scanning on a GitHub Actions cron with results published to Slack, so older images are patched against a refreshed CVE database and pass Wiz compliance scans.</li>
-              <li>Containerized legacy VM-based workloads and standardized Helm deployments with ArgoCD, moving manual releases onto a GitOps pipeline.</li>
-              <li>Administered GitHub for 100+ repositories: branch protection, CODEOWNERS, required checks, and secret scanning; migrated CI from Jenkins to GitHub Actions and packages from JFrog Artifactory to GitHub Packages.</li>
-              <li>Managed AWS with Terraform, expanded Datadog and CloudWatch dashboards and alerting, and served on the platform on-call rotation leading incident response and root-cause analysis.</li>
-              <li>Drove Devbox adoption across the engineering organization with a documented bootstrap and self-service onboarding.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <!-- Jul 2023 - Mar 2024: Senior Associate Software Engineer -->
-      <div class="accordion-item">
-        <h3 class="accordion-header" id="headingTwo">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-            RVO Health &mdash; Senior Associate Software Engineer, MVP Launch Team&nbsp;<span class="role-dates">(Jul 2023 &ndash; Mar 2024)</span>
-          </button>
-        </h3>
-        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
-          data-bs-parent="#timelineAccordion">
-          <div class="accordion-body">
-            <ul>
-              <li>Shipped a HIPAA-regulated B2B and B2C MVP on schedule with a 10-person team, designing and implementing Scala backend services and event-driven business logic.</li>
-              <li>Produced system diagrams and technical documentation for complex feature flows to align engineers and stakeholders.</li>
-              <li>Supported production readiness through code reviews, on-call rotations, incident response, and hotfix releases.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <!-- Feb 2022 - Jul 2023: Associate Software Engineer -->
-      <div class="accordion-item">
-        <h3 class="accordion-header" id="headingThree">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-            data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-            Optum, then RVO Health &mdash; Associate Software Engineer, Core Product&nbsp;<span class="role-dates">(Feb 2022 &ndash; Jul 2023)</span>
-          </button>
-        </h3>
-        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
-          data-bs-parent="#timelineAccordion">
-          <div class="accordion-body">
-            <ul>
-              <li>Joined through Optum's Technology Development Program and converted to a full-time offer after the first rotation; the team moved into RVO Health, the Optum and Red Ventures joint venture, in November 2022.</li>
-              <li>Operated and debugged 24/7 production Scala microservices for state-government healthcare clients under SLA, with Splunk and Datadog for diagnosis and operational visibility.</li>
-              <li>Built PostgreSQL-backed REST APIs and drove root-cause-analysis fixes that reduced incident recurrence.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <!-- 2012 - 2021: Before engineering -->
-      <div class="accordion-item">
-        <h3 class="accordion-header" id="headingFour">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-            data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-            Before engineering&nbsp;<span class="role-dates">(2012 &ndash; 2021)</span>
-          </button>
-        </h3>
-        <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
-          data-bs-parent="#timelineAccordion">
-          <div class="accordion-body">
-            <ul>
-              <li>Composed and produced music for clients, ran live A/V for a CUNY campus media-services office, and handled business development at ZenoRadio, an internet radio startup, where I launched and ran several revenue projects.</li>
-              <li>Changed careers through CUNY City Tech's Emerging Media Technology program and Optum's Technology Development Program.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
+    <div class="signoff">
+      <p class="place"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#pin" /></svg>Greater San Diego Area &middot; Temecula, CA</p>
+      <p class="sign"><a href="#top" aria-label="Arash Izadi, back to the top"><img src="/assets/logo.svg" alt="" width="132" height="132" loading="lazy" /></a>&copy; 2027</p>
     </div>
-  </div>
+    <span class="dock" id="dock" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#mail" /></svg></span>
+  </footer>
 
-  <!-- Education Section -->
-  <div class="container my-5">
-    <h2 class="mb-4">Education &amp; Certifications</h2>
-    <div class="row">
-      <div class="col-md-6">
-        <ul>
-          <li>B.Tech. in Emerging Media Technology, CUNY New York City College of Technology, 2021 (Dean's List).</li>
-          <li>A.A.S. in Music Production, CUNY Queensborough Community College, 2018.</li>
-          <li>M.S. in Computer Science, University of Colorado Boulder, in progress (part-time).</li>
-        </ul>
-      </div>
-
-      <div class="col-md-6">
-        <ul>
-          <li>Microsoft Certified: Azure Fundamentals and Azure AI Fundamentals, 2020.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
-  <!-- Speaking & Honors Section -->
-  <div class="container my-5">
-    <h2 class="mb-4">Speaking &amp; Honors</h2>
-    <ul>
-      <li>
-        Speaker, Intuit Open Source Meetup | Platform Engineering &amp; AI (San Diego, April 2026):
-        Presented "What is Devbox and why you need it?" on reproducible developer environments, onboarding speed,
-        and CI consistency.
-        <a href="https://vimeo.com/1187943347?fl=pl&fe=sh#t=35m40s" target="_blank" rel="noopener noreferrer">
-          Watch talk <span class="visually-hidden">(opens in new tab)</span>
-        </a>
-      </li>
-      <li>
-        2nd place, US-China Young Maker Competition 2026 (Shanghai), as a side-project contributor to AccessFirst, a PhD
-        research team's AI chat service for mental-health treatment navigation in LA County: set up the Kubernetes
-        environment, Helm charts, RFCs, and repository management.
-      </li>
-      <li>Active in open source and engineering meetups across San Diego, Irvine, and Los Angeles.</li>
-    </ul>
-  </div>
-
-  <!-- Skills Section -->
-  <div class="container my-5">
-    <h2 class="mb-4">Skills &amp; Tools</h2>
-    <div class="row">
-
-      <div class="col-md-4">
-        <h3 class="h5">Platform &amp; Cloud</h3>
-        <ul>
-          <li>AWS: EKS, EC2, Lambda, S3, RDS, IAM, KMS, Secrets Manager, Transfer Family, CloudWatch, Bedrock</li>
-          <li>Kubernetes, Helm, ArgoCD, Docker, Linkerd</li>
-          <li>Terraform and infrastructure as code</li>
-          <li>Least-privilege IAM, IRSA, mTLS, Wiz, secret scanning</li>
-          <li>SOC 2 and HIPAA environments</li>
-        </ul>
-      </div>
-
-      <div class="col-md-4">
-        <h3 class="h5">Delivery &amp; Observability</h3>
-        <ul>
-          <li>GitHub Actions, GitHub administration, GitOps</li>
-          <li>Jenkins, GitHub Packages, JFrog Artifactory</li>
-          <li>Devbox and reproducible developer environments</li>
-          <li>Datadog, Splunk, CloudWatch</li>
-          <li>On-call, incident response, root-cause analysis</li>
-        </ul>
-      </div>
-
-      <div class="col-md-4">
-        <h3 class="h5">Languages &amp; Practices</h3>
-        <ul>
-          <li>Go, Scala, Ruby on Rails, Python, Bash, SQL (PostgreSQL)</li>
-          <li>REST APIs, event-driven services, Rails monolith modernization</li>
-          <li>RFCs, architecture reviews, system design</li>
-          <li>Code review, mentoring, Agile / Kanban</li>
-          <li>AI-assisted engineering workflows and LLM tooling</li>
-        </ul>
-      </div>
-
-    </div>
-  </div>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-    (function () { // Apply theme on load
-      const saved = localStorage.getItem('theme');
-      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-
-      const shouldBeDark = (saved === 'dark') || (!saved && prefersDark);
-      if (shouldBeDark) {
-        document.body.classList.add('dark-mode');
-      }
-
-      updateIcon(shouldBeDark);
-      const btn = document.querySelector('[data-theme-toggle]');
-      if (btn) btn.setAttribute('aria-pressed', String(shouldBeDark));
-    })();
-
-    function toggleMode() {
-      const isDark = document.body.classList.toggle('dark-mode');
-      localStorage.setItem('theme', isDark ? 'dark' : 'light');
-      updateIcon(isDark);
-
-      const btn = document.querySelector('[data-theme-toggle]');
-      if (btn) btn.setAttribute('aria-pressed', String(isDark));
-    }
-
-    function updateIcon(isDark) {
-      const icon = document.querySelector('[data-theme-toggle] i');
-      if (!icon) return;
-      icon.classList.toggle('bi-moon-fill', !isDark);
-      icon.classList.toggle('bi-sun-fill', isDark);
-    }
-
-  </script>
-
+  <dialog class="palette" id="palette" aria-label="Search this site">
+    <label><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#search" /></svg><input type="text" id="query" role="combobox" aria-expanded="true" aria-controls="results" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Search tools, projects, and actions" aria-label="Search tools, projects, and actions" /></label>
+    <ul id="results" role="listbox" aria-label="Results"></ul>
+    <p id="palette-help"><kbd>&uarr;</kbd><kbd>&darr;</kbd> to move, <kbd>Enter</kbd> to choose, <kbd>Esc</kbd> to close</p>
+  </dialog>
 </body>
 
 </html>
