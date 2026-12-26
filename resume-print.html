@@ -6,9 +6,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Arash Izadi Resume</title>
   <style>
+    /* Matches assets/site.css. Text only changes here, never through styling. */
+    @font-face {
+      font-family: "National Park";
+      font-weight: 200 800;
+      src: url("https://cdn.jsdelivr.net/npm/@fontsource-variable/national-park@5.3.1/files/national-park-latin-wght-normal.woff2") format("woff2");
+    }
+
+    @font-face {
+      font-family: "Instrument Sans";
+      font-weight: 400 700;
+      src: url("https://cdn.jsdelivr.net/npm/@fontsource-variable/instrument-sans@5.3.1/files/instrument-sans-latin-wght-normal.woff2") format("woff2");
+    }
+
     @page {
       size: letter;
-      margin: 0.35in;
+      margin: 0.35in 0.42in;
     }
 
     * {
@@ -17,102 +30,93 @@
 
     body {
       margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      color: #18212b;
+      font: 400 11.3px/1.265 "Instrument Sans", "Segoe UI", Arial, sans-serif;
+      color: #17222b;
       background: #fff;
-      line-height: 1.28;
-      font-size: 11.5px;
+      font-variant-ligatures: none; /* keeps copied and parsed text plain */
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
     }
 
-    .resume-sheet {
-      width: 100%;
-      max-width: none;
+    h1, h2, h3, p, ul {
       margin: 0;
-      padding: 0;
+    }
+
+    h1, h2, h3, .title, .employer {
+      font-family: "National Park", "Trebuchet MS", sans-serif;
     }
 
     .header {
-      border-bottom: 2px solid #18212b;
-      padding-bottom: 8px;
-      margin-bottom: 10px;
+      padding: 11px 16px 10px;
+      margin-bottom: 7px;
+      border-radius: 8px;
+      background: #3a5163;
+      color: #fff;
     }
 
     .header h1 {
-      margin: 0 0 4px;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 24px;
-      line-height: 1.05;
+      font-size: 31px;
+      line-height: 1;
+      letter-spacing: -0.01em;
     }
 
     .header .title {
-      margin: 0 0 6px;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 13px;
-      font-weight: 700;
+      margin: 3px 0 7px;
+      font-size: 14.5px;
+      font-weight: 600;
     }
 
     .header .meta {
-      font-size: 11px;
-      color: #405261;
       display: flex;
       flex-wrap: wrap;
-      gap: 6px 12px;
-      font-family: Tahoma, Verdana, Arial, sans-serif;
-      letter-spacing: 0.01em;
+      gap: 4px 18px;
+      font-size: 11.4px;
+      font-weight: 500;
     }
 
-    .header .meta a,
-    .header .meta a:visited {
+    .header .meta a {
       color: inherit;
-      text-decoration: underline;
+      text-underline-offset: 2px;
     }
 
     .contact-item {
       display: inline-flex;
       align-items: center;
-      gap: 4px;
+      gap: 6px;
     }
 
-    .contact-icon {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 12px;
-      height: 12px;
-      line-height: 1;
-      flex: 0 0 12px;
-    }
-
+    .contact-icon,
     .contact-icon svg {
+      display: block;
       width: 12px;
       height: 12px;
-      fill: currentColor;
-    }
-
-    .summary {
-      margin: 0 0 6px;
+      fill: #f4c64f;
     }
 
     .section {
-      margin-bottom: 10px;
+      margin-bottom: 7px;
     }
 
     .section h2 {
-      margin: 0 0 4px;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: #405261;
+      margin-bottom: 3px;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #3a5163;
     }
 
-    .employer {
+    .employer,
+    .experience-item h3 {
       display: flex;
       justify-content: space-between;
       gap: 12px;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 11.5px;
-      margin: 0 0 4px;
+    }
+
+    .employer {
+      margin-bottom: 4px;
+      padding-bottom: 3px;
+      border-bottom: 1.5px solid #3a5163;
+      font-size: 12.5px;
     }
 
     .employer .name {
@@ -121,42 +125,36 @@
 
     .employer .note {
       font-weight: 400;
-      color: #405261;
+      color: #4c5b66;
     }
 
     .experience-item {
-      margin-bottom: 6px;
+      margin-bottom: 5px;
       break-inside: avoid;
     }
 
     .experience-item h3 {
-      margin: 0 0 2px;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 11px;
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
+      margin-bottom: 1px;
+      font-size: 12.5px;
+      font-weight: 700;
     }
 
     .experience-item h3 .dates {
-      font-weight: 400;
-      font-style: italic;
-      color: #405261;
+      font-weight: 500;
+      color: #4c5b66;
       white-space: nowrap;
     }
 
     ul {
-      margin: 0;
       padding-left: 14px;
     }
 
-    li + li {
-      margin-top: 3px;
+    li::marker {
+      color: #b8202d;
     }
 
-    .skills-list {
-      columns: 2;
-      column-gap: 20px;
+    li + li {
+      margin-top: 1.5px;
     }
 
     .edu-list li,
@@ -213,51 +211,61 @@
       <section class="experience-item">
         <h3><span>Senior Software Engineer, Platform &amp; Infrastructure</span><span class="dates">Feb 2026 &ndash; Present</span></h3>
         <ul>
-          <li>Re-architected a mission-critical self-managed SFTP subsystem onto AWS Transfer Family (Lambda auth, Secrets
-            Manager, S3, KMS) with Terraform and a new AWS SDK library in Rails, serving dozens of B2B partners.</li>
-          <li>Led an account-wide cost audit that materially reduced AWS spend: ECR lifecycle policies, log-volume
-            reduction, right-sizing, and decommissioning idle resources.</li>
-          <li>Designed scoped, least-privilege authorization for engineers and services, including just-in-time admin
-            access and per-resource visibility, across a SOC 2 and HIPAA environment.</li>
-          <li>Modernized the core Rails monolith: migrated its database across regions, replaced legacy job systems with
-            Solid Queue and Kubernetes-native jobs, and rewrote jQuery views as modern Rails templates.</li>
+          <li>Turned manual vulnerability fixes into a review-and-approve step across dozens of services by building an
+            agentic system in Go on Amazon Bedrock (GitHub, Atlassian, and Slack APIs) that investigates,
+            fixes, and tests each one within strict guardrails.</li>
+          <li>Gave engineers and AI agents every action of the internal release tool, plus guided investigations, by
+            adding an MCP server.</li>
+          <li>Migrated ~50 B2B partners off a self-managed SFTP subsystem in one month with zero downtime by re-architecting it onto AWS Transfer Family (Lambda auth, Secrets Manager, S3, KMS) with Terraform
+            and a new AWS SDK library in Rails.</li>
+          <li>Materially reduced AWS spend by leading an account-wide audit of ECR lifecycles, log volume, right-sizing,
+            and idle resources.</li>
+          <li>Retired standing admin access across a SOC 2 and HIPAA environment by designing scoped, least-privilege
+            authorization for engineers and services, with just-in-time admin access and per-resource
+            visibility.</li>
+          <li>Modernized the core Rails monolith from database to views by migrating its database across regions,
+            replacing legacy job systems with Solid Queue and Kubernetes-native jobs, and rewriting jQuery
+            views as modern Rails templates.</li>
         </ul>
       </section>
 
       <section class="experience-item">
         <h3><span>Senior Associate Platform Engineer</span><span class="dates">Mar 2024 &ndash; Feb 2026</span></h3>
         <ul>
-          <li>Built the standard release and promotion pipeline in Go on GitHub Actions (GitHub and Jira APIs): promotion
-            time cut from hours to minutes (~95%), fully auditable, carrying ~120 deploys a week.</li>
-          <li>Hardened EKS with IRSA, VPC CIDR controls, and least-privilege IAM, and enforced service-to-service mTLS
-            with Linkerd policies across all services.</li>
-          <li>Built weekly ECR image vulnerability scanning on a GitHub Actions cron with results to Slack, so legacy
-            images are patched against a refreshed CVE database and pass Wiz compliance scans.</li>
-          <li>Containerized legacy VM-based workloads and standardized Helm deployments with ArgoCD (GitOps); took over
-            stalled containerization efforts and delivered them.</li>
-          <li>Administered GitHub for 100+ repos (branch protection, CODEOWNERS, required checks, secret scanning);
-            migrated CI from Jenkins to GitHub Actions and packages from JFrog Artifactory to GitHub Packages.</li>
-          <li>Managed AWS with Terraform, expanded Datadog and CloudWatch alerting, and served on the platform on-call
-            rotation leading incident response and RCA; authored the RFC for AWS Bedrock-assisted on-call triage.</li>
-          <li>Launched weekly platform office hours and drove Devbox adoption across the engineering organization through
-            a documented bootstrap and self-service onboarding.</li>
+          <li>Cut promotion time ~95%, from hours to minutes, across ~120 deploys a week by building the standard release
+            and promotion pipeline in Go on GitHub Actions (GitHub and Jira APIs), fully auditable.</li>
+          <li>Secured traffic between all ~60 microservices by enforcing service-to-service mTLS with Linkerd policies and
+            hardening EKS with IRSA, VPC CIDR controls, and least-privilege IAM.</li>
+          <li>Kept container images passing Wiz compliance scans, checked weekly, by building ECR vulnerability scanning
+            on a GitHub Actions cron with results to Slack, so legacy images are patched against a refreshed
+            CVE database.</li>
+          <li>Moved legacy VM workloads onto one standard Kubernetes path by containerizing them and standardizing Helm
+            with ArgoCD (GitOps).</li>
+          <li>Standardized CI and code protection across 100+ repos by administering GitHub (branch protection,
+            CODEOWNERS, required checks, secret scanning) and migrating CI from Jenkins to GitHub Actions
+            and packages from JFrog Artifactory to GitHub Packages.</li>
+          <li>Held production steady with no outage through availability-zone failover drills by managing AWS with
+            Terraform, expanding Datadog and CloudWatch alerting, and leading on-call incident response and
+            RCA; authored the RFC for AWS Bedrock-assisted on-call triage.</li>
+          <li>Brought self-service, reproducible environments to the engineering organization by driving Devbox adoption
+            through a documented bootstrap and launching weekly platform office hours.</li>
         </ul>
       </section>
 
       <section class="experience-item">
         <h3><span>Senior Associate Software Engineer, MVP Launch Team</span><span class="dates">Jul 2023 &ndash; Mar 2024</span></h3>
         <ul>
-          <li>Shipped a HIPAA-regulated B2B/B2C MVP on schedule with a 10-person team: designed and implemented Scala
-            backend services and event-driven logic; wrote system diagrams and technical docs; carried on-call and hotfix
-            releases.</li>
+          <li>Shipped a HIPAA-regulated B2B/B2C MVP on schedule with a 10-person team by designing and implementing Scala
+            backend services and event-driven logic, writing system diagrams and technical docs, and
+            carrying on-call and hotfix releases.</li>
         </ul>
       </section>
 
       <section class="experience-item">
         <h3><span>Associate Software Engineer, Core Product (Optum TDP, then RVO Health)</span><span class="dates">Feb 2022 &ndash; Jul 2023</span></h3>
         <ul>
-          <li>Operated and debugged 24/7 production Scala microservices for state-government healthcare clients under SLA;
-            built PostgreSQL-backed REST APIs and drove RCA fixes that cut incident recurrence (Splunk, Datadog).</li>
+          <li>Cut incident recurrence on 24/7 production Scala microservices for state-government healthcare clients under
+            SLA by debugging production issues and driving RCA fixes (Splunk, Datadog); built PostgreSQL-backed REST APIs.</li>
         </ul>
       </section>
     </section>
@@ -265,13 +273,17 @@
     <section class="section">
       <h2>Skills</h2>
       <ul class="skills-list">
-        <li><strong>Cloud &amp; Infrastructure:</strong> AWS (EKS, EC2, Lambda, S3, RDS, IAM, KMS, Secrets Manager,
-          Transfer Family, CloudWatch, Bedrock), Kubernetes, Helm, ArgoCD, Terraform, Docker, Linkerd</li>
+        <li><strong>Cloud &amp; Infrastructure:</strong> AWS (EKS, EC2, ECR, Lambda, S3, RDS, Route 53, IAM, KMS,
+          Secrets Manager, Transfer Family, CloudWatch, Bedrock), Kubernetes, Helm, ArgoCD, Terraform,
+          Docker, Linkerd, Linux</li>
+        <li><strong>AI &amp; Agents:</strong> agentic systems, MCP servers, LLM tooling, AI-assisted engineering
+          workflows</li>
         <li><strong>CI/CD &amp; Observability:</strong> GitHub Actions, GitHub administration, GitOps, Jenkins, Devbox,
-          Datadog, Splunk, CloudWatch</li>
-        <li><strong>Languages:</strong> Go, Scala, Ruby on Rails, Python, Bash, SQL (PostgreSQL)</li>
-        <li><strong>Security &amp; Practices:</strong> SOC 2, HIPAA, least-privilege IAM, IRSA, mTLS, Wiz, incident
-          response, RCA, RFCs, system design, mentoring</li>
+          Datadog, Splunk, PagerDuty</li>
+        <li><strong>Languages:</strong> Go, Scala, Ruby on Rails, Python, JavaScript, Bash, PowerShell, SQL (PostgreSQL)</li>
+        <li><strong>Security &amp; Practices:</strong> SOC 2, HIPAA, least-privilege IAM, IRSA, Kubernetes RBAC, mTLS,
+          Wiz, CodeQL, Dependabot, incident response, RCA, disaster recovery, RFCs, system design, Agile,
+          mentoring</li>
       </ul>
     </section>
 
@@ -287,7 +299,7 @@
       <h2>Talks &amp; Honors</h2>
       <ul>
         <li>Speaker, Intuit Platform Engineering &amp; AI Open Source Meetup, San Diego, April 2026: &ldquo;What is
-          Devbox and why you need it?&rdquo; on reproducible developer environments and onboarding.</li>
+            Devbox and why you need it?&rdquo;</li>
         <li>2nd place, US-China Young Maker Competition 2026 (Shanghai): side project with a PhD research team on
           AccessFirst, an AI chat for mental-health treatment navigation in LA County &mdash; Kubernetes, Helm, RFCs,
           repository management.</li>
