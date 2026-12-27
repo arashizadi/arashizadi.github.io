@@ -207,6 +207,13 @@ emblem.disabled = reducedMotion.matches;
 emblem.addEventListener("click", replayLogo);
 new IntersectionObserver(([entry]) => emblem.classList.toggle("away", !entry.isIntersecting)).observe(emblem);
 
+/* Bold Commander's site publishes its current version. If that can't be read, the number in the page stays. */
+const bcVersion = $("[data-bc-version]");
+fetch("/bc/version.json")
+  .then((response) => response.json())
+  .then(({ version }) => { if (/^\d+\.\d+\.\d+$/.test(version)) bcVersion.textContent = version; })
+  .catch(() => {});
+
 /* Quick search: press / or Ctrl+K. */
 {
   const dialog = $("#palette");
@@ -228,7 +235,7 @@ new IntersectionObserver(([entry]) => emblem.classList.toggle("away", !entry.isI
   const entries = () => [
     ...sections,
     { name: "Open the Bold Commander site", icon: "panes", hint: "File manager for the terminal", more: "bc project go", run: () => { location.href = "/bc/"; } },
-    { name: "Download Bold Commander", icon: "download", hint: "Version 0.1.0", more: "bc install release", run: () => { location.href = "/bc/#install"; } },
+    { name: "Download Bold Commander", icon: "download", hint: `Version ${bcVersion.textContent}`, more: "bc install release", run: () => { location.href = "/bc/#install"; } },
     { name: "Open resume (PDF)", icon: "file", hint: "Action", more: "cv download", run: () => { location.href = "/Arash_Izadi_Resume.pdf"; } },
     { name: "Copy email address", icon: "copy", hint: MAIL, more: "contact", run: () => { go("contact")(); copy($("#copy-mail"), MAIL); } },
     { name: "Open LinkedIn", icon: "linkedin", hint: "Action", run: () => { location.href = "https://linkedin.com/in/arashizadi"; } },
